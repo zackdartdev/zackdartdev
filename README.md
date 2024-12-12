@@ -1,9 +1,9 @@
 ### Olá, eu sou Isaac Lamego Silva, Desenvolvedor Android Mobile! 👋
 
 
-- 🔭 Hoje trabalho com mobile
-- 🌱 Estudando React Native e Kotlin
-- 📫 Entre em contato comigo: zackfullstack@gmail.com / zackdartdevjr@gmail.com
+- 🔭 Hoje trabalho com FullStack
+- 🌱 Estudando Angular e Figma
+- 📫 Entre em contato comigo: zackflutterdevjr@gmail.com / skyvisionzackmkt@gmail.com
 - 😄 Pronouns: ele/dele 
 
 <div style="display: inline_block"><br>
