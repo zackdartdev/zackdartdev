@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#04060a"/>
+      <stop offset="55%" stop-color="#080e1a"/>
+      <stop offset="100%" stop-color="#05080f"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="78%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#4da2ff" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#1d63ed" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#04060a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="18%" cy="82%" r="40%">
+      <stop offset="0%" stop-color="#9ccbff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#04060a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d63ed" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#4da2ff" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#9ccbff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#4da2ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ribbon2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4da2ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4da2ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#9ccbff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4da2ff"/>
+      <stop offset="100%" stop-color="#9ccbff"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="310" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes floatWave {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      .dot { animation: pulseDot 2.2s ease-in-out infinite; }
+      .wave { animation: floatWave 7s ease-in-out infinite; }
+      .wave2 { animation: floatWave 9s ease-in-out infinite reverse; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <rect width="1200" height="310" fill="url(#grid)"/>
+    <rect width="1200" height="310" fill="url(#glow1)"/>
+    <rect width="1200" height="310" fill="url(#glow2)"/>
+
+    <!-- Flowing WebGL-inspired light ribbons -->
+    <g class="wave">
+      <path d="M -40 245 C 210 155, 420 275, 690 165 C 890 85, 1045 140, 1240 60" stroke="url(#ribbon1)" stroke-width="2.2" fill="none"/>
+      <path d="M -40 258 C 225 170, 440 288, 705 180 C 905 98, 1055 155, 1240 78" stroke="url(#ribbon2)" stroke-width="1.2" fill="none"/>
+    </g>
+    <g class="wave2">
+      <path d="M -40 225 C 250 285, 510 120, 770 195 C 960 250, 1090 130, 1240 115" stroke="url(#ribbon2)" stroke-width="1.4" fill="none"/>
+      <path d="M 540 -10 C 660 110, 820 90, 960 215 C 1050 295, 1140 250, 1220 295" stroke="url(#ribbon2)" stroke-width="1" fill="none"/>
+    </g>
+
+    <!-- Subtle decorative nodes on the right -->
+    <g opacity="0.9">
+      <rect x="835" y="54" width="310" height="198" rx="14" fill="#0b0f15" fill-opacity="0.82" stroke="#ffffff" stroke-opacity="0.1"/>
+      <rect x="835" y="54" width="310" height="34" rx="14" fill="#101724" fill-opacity="0.9"/>
+      <rect x="835" y="76" width="310" height="12" fill="#101724" fill-opacity="0.9"/>
+      <line x1="835" y1="88" x2="1145" y2="88" stroke="#ffffff" stroke-opacity="0.08"/>
+      <circle cx="855" cy="71" r="4.5" fill="#ff5f56" fill-opacity="0.85"/>
+      <circle cx="870" cy="71" r="4.5" fill="#ffbd2e" fill-opacity="0.85"/>
+      <circle cx="885" cy="71" r="4.5" fill="#27c93f" fill-opacity="0.85"/>
+      <text x="904" y="75" fill="#7d8799" font-size="11" class="mono">gotham://sentinel-core</text>
+
+      <text x="855" y="114" fill="#4da2ff" font-size="11" class="mono">$ zack --profile --sync</text>
+      <text x="855" y="138" fill="#7d8799" font-size="11" class="mono">[ROLE]</text>
+      <text x="908" y="138" fill="#f1f4f9" font-size="11" class="mono">TI &amp; Operações Estratégicas</text>
+      <text x="855" y="160" fill="#7d8799" font-size="11" class="mono">[AI]  </text>
+      <text x="908" y="160" fill="#9ccbff" font-size="11" class="mono">LLM Local · Agentes · RAG</text>
+      <text x="855" y="182" fill="#7d8799" font-size="11" class="mono">[ERP] </text>
+      <text x="908" y="182" fill="#f1f4f9" font-size="11" class="mono">Protheus · Tasy · Sênior</text>
+      <text x="855" y="204" fill="#7d8799" font-size="11" class="mono">[PRIV]</text>
+      <text x="908" y="204" fill="#4ade80" font-size="11" class="mono">0 bytes cloud · LGPD ready</text>
+      <rect x="855" y="220" width="270" height="20" rx="6" fill="#4da2ff" fill-opacity="0.12" stroke="#4da2ff" stroke-opacity="0.28"/>
+      <text x="868" y="234" fill="#9ccbff" font-size="10.5" class="mono">GOTHAMOS + SLY · EM DESENVOLVIMENTO</text>
+    </g>
+
+    <!-- Status pill -->
+    <rect x="54" y="46" width="332" height="28" rx="14" fill="#0d1522" stroke="#4da2ff" stroke-opacity="0.35"/>
+    <circle cx="72" cy="60" r="4" fill="#4ade80" class="dot"/>
+    <text x="84" y="64" fill="#9ccbff" font-size="11.5" font-weight="600" letter-spacing="0.8" class="mono">ZACK STUDIOS · 6 PAÍSES · 100% REMOTO</text>
+
+    <!-- Main heading -->
+    <text x="54" y="132" fill="#f1f4f9" font-size="48" font-weight="700" letter-spacing="-1.2" class="sans">Isaac Lamego</text>
+    <text x="54" y="168" fill="url(#accentText)" font-size="22" font-weight="600" letter-spacing="-0.2" class="sans">Onde tecnologia encontra gestão.</text>
+
+    <!-- Lead copy -->
+    <text x="54" y="204" fill="#b4bfd1" font-size="14.5" class="sans">Fundador da Zack Studios · Analista de TI &amp; Operações Estratégicas</text>
+    <text x="54" y="226" fill="#7d8799" font-size="13.5" class="sans">Engenharia de LLM, IA local, automação de processos, ERPs e neurotecnologia aplicada.</text>
+
+    <!-- Bottom metadata bar -->
+    <line x1="54" y1="256" x2="785" y2="256" stroke="#ffffff" stroke-opacity="0.085"/>
+    <text x="54" y="280" fill="#7d8799" font-size="11.5" class="mono">RIO DE JANEIRO, RJ · ADS (IBMR) · MBA (HSMu) · PT-BR / EN</text>
+    <text x="598" y="280" fill="#4da2ff" font-size="11.5" font-weight="600" class="mono">zackstudios.vercel.app</text>
+  </g>
+
+  <!-- Outer subtle frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="17.5" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.5"/>
+</svg>

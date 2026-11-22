@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="122" viewBox="0 0 1200 122" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d131d"/>
+      <stop offset="100%" stop-color="#070a10"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <!-- Card 1 -->
+  <rect x="1" y="1" width="286" height="120" rx="14" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.09"/>
+  <text x="24" y="31" fill="#7d8799" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">EMPRESAS ATENDIDAS</text>
+  <text x="24" y="74" fill="#f1f4f9" font-size="36" font-weight="700" letter-spacing="-0.8" class="sans">30<tspan fill="#4da2ff">+</tspan></text>
+  <text x="24" y="100" fill="#8b96aa" font-size="12" class="sans">Apoio técnico e operacional B2B</text>
+
+  <!-- Card 2 -->
+  <rect x="305" y="1" width="286" height="120" rx="14" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.09"/>
+  <text x="328" y="31" fill="#7d8799" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">ORÇAMENTO DEFENDIDO</text>
+  <text x="328" y="74" fill="#f1f4f9" font-size="36" font-weight="700" letter-spacing="-0.8" class="sans">R$ <tspan fill="#9ccbff">75k</tspan></text>
+  <text x="328" y="100" fill="#8b96aa" font-size="12" class="sans">Estruturação de ecossistema empresarial</text>
+
+  <!-- Card 3 -->
+  <rect x="609" y="1" width="286" height="120" rx="14" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.09"/>
+  <text x="632" y="31" fill="#7d8799" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">ALCANCE GLOBAL</text>
+  <text x="632" y="74" fill="#f1f4f9" font-size="36" font-weight="700" letter-spacing="-0.8" class="sans">6 <tspan fill="#4da2ff" font-size="22">países</tspan></text>
+  <text x="632" y="100" fill="#8b96aa" font-size="12" class="sans">BR · US · PT · CH · DE · FR (100% remoto)</text>
+
+  <!-- Card 4 -->
+  <rect x="913" y="1" width="286" height="120" rx="14" fill="url(#cardBg)" stroke="#4da2ff" stroke-opacity="0.28"/>
+  <text x="936" y="31" fill="#9ccbff" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">ARQUITETURA IA LOCAL</text>
+  <text x="936" y="74" fill="#f1f4f9" font-size="36" font-weight="700" letter-spacing="-0.8" class="sans">0 <tspan fill="#4ade80" font-size="22">bytes cloud</tspan></text>
+  <text x="936" y="100" fill="#8b96aa" font-size="12" class="sans">Privacidade por design · Conformidade LGPD</text>
+</svg>
