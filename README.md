@@ -1,12 +1,12 @@
 <div align="center">
-  <a href="https://zackstudios.vercel.app" target="_blank">
-    <img src="./assets/hero-banner.svg" alt="Zack Studios — Isaac Lamego | TI, IA local e automação" width="100%" />
+  <a href="https://zacklab.vercel.app" target="_blank">
+    <img src="./assets/hero-banner.svg" alt="ZackLab — Isaac Lamego | TI, IA local e automação" width="100%" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://zackstudios.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-zackstudios.vercel.app-1d63ed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio Zack Studios" />
+  <a href="https://zacklab.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-zacklab.vercel.app-1d63ed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio ZackLab" />
   </a>
   <a href="https://gothamos-neural-studio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/GothamOS-Live%20Demo-facc15?style=for-the-badge&logo=openai&logoColor=09090b" alt="GothamOS Demo" />
@@ -29,7 +29,7 @@
 
 ### `//` Sobre Mim
 
-Sou **Isaac Lamego Silva** (23 anos, Rio de Janeiro — RJ), **Fundador da [Zack Studios](https://zackstudios.vercel.app)** e **Analista de TI & Operações Estratégicas**.
+Sou **Isaac Lamego Silva** (23 anos, Rio de Janeiro — RJ), **Fundador da [ZackLab](https://zacklab.vercel.app)** e **Analista de TI & Operações Estratégicas**.
 
 Autodidata e neurodivergente, transformo processos, dados e regras de negócio em sistemas que funcionam — unindo **engenharia de software**, **IA local com privacidade (LGPD)**, **automação operacional** e **visão executiva de gestão**. Formado em **Análise e Desenvolvimento de Sistemas (IBMR)**, cursando **MBA em Gestão Empresarial e Estratégia Competitiva (HSMu)** e entusiasta de **Neurociência e Neurotecnologia** aplicada à cognição e tomada de decisão.
 
@@ -40,12 +40,12 @@ Autodidata e neurodivergente, transformo processos, dados e regras de negócio e
 <br/>
 
 <div align="center">
-  <img src="./assets/metrics-strip.svg" alt="Zack Studios em números: 30+ empresas atendidas, R$ 75k orçamento defendido, 6 países, 0 bytes cloud" width="100%" />
+  <img src="./assets/metrics-strip.svg" alt="ZackLab em números: 30+ empresas atendidas, R$ 75k orçamento defendido, 6 países, 0 bytes cloud" width="100%" />
 </div>
 
 ---
 
-### `//` Produtos & Ecossistema Zack Studios
+### `//` Produtos & Ecossistema ZackLab
 
 <table>
   <tr>
@@ -61,13 +61,13 @@ Autodidata e neurodivergente, transformo processos, dados e regras de negócio e
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🧠 <a href="https://zackstudios.vercel.app">Sly</a> &nbsp;<code>NEUROTECNOLOGIA · EM DESENVOLVIMENTO</code></h4>
+      <h4>🧠 <a href="https://zacklab.vercel.app">Sly</a> &nbsp;<code>NEUROTECNOLOGIA · EM DESENVOLVIMENTO</code></h4>
       <p>
         <strong>Hub PWA de performance cognitiva e ciência comportamental estilo streaming.</strong><br/>
         Transforma fundamentos de neurobiologia, regulação circadiana, foco profundo e decomposição estrutural em trilhas práticas e microaulas diretas ao ponto — desenhado para elevar clareza mental e qualidade de decisão no dia a dia.
       </p>
       <p>
-        <a href="https://zackstudios.vercel.app"><img src="https://img.shields.io/badge/Acesso%20Antecipado-zackstudios.vercel.app-e50914?style=flat-square&logo=vercel&logoColor=white" alt="Sly Early Access"/></a>
+        <a href="https://zacklab.vercel.app"><img src="https://img.shields.io/badge/Acesso%20Antecipado-zacklab.vercel.app-e50914?style=flat-square&logo=vercel&logoColor=white" alt="Sly Early Access"/></a>
       </p>
     </td>
   </tr>
@@ -135,7 +135,7 @@ Autodidata e neurodivergente, transformo processos, dados e regras de negócio e
 
 ### `//` Experiência & Formação
 
-- **Fundador** — **Zack Studios** · Consultoria de TI, IA local, automação de processos, integração de ERPs e desenvolvimento sob medida.
+- **Fundador** — **ZackLab** · Consultoria de TI, IA local, automação de processos, integração de ERPs e desenvolvimento sob medida.
 - **Analista de TI, Processos e Suporte Administrativo** — **SkyVision Creative Studio** *(Jun 2024 – Set 2026)* · Infraestrutura de TI para operação internacional, automações, lançamentos digitais, engenharia de prompt e documentação no Notion.
 - **MBA em Gestão Empresarial e Estratégia Competitiva** — **HSM University (HSMu)** · *Business Agility, Inteligência Competitiva, Liderança e Decisão Orientada a Dados.*
 - **Análise e Desenvolvimento de Sistemas (ADS)** — **Centro Universitário IBMR** · *+ Unidade Curricular Complementar em Processos Gerenciais & Qualidade.*
@@ -143,7 +143,7 @@ Autodidata e neurodivergente, transformo processos, dados e regras de negócio e
 ---
 
 <div align="center">
-  <a href="https://zackstudios.vercel.app" target="_blank">
-    <img src="./assets/footer-banner.svg" alt="Zack Studios — Do diagnóstico à execução, sem caixa-preta." width="100%" />
+  <a href="https://zacklab.vercel.app" target="_blank">
+    <img src="./assets/footer-banner.svg" alt="ZackLab — Do diagnóstico à execução, sem caixa-preta." width="100%" />
   </a>
 </div>
