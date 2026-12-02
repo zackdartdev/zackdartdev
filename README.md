@@ -20,8 +20,8 @@
   <a href="mailto:neuroforgezack@gmail.com">
     <img src="https://img.shields.io/badge/IA%20%26%20Sistemas-neuroforgezack%40gmail.com-0b0f15?style=for-the-badge&logo=gmail&logoColor=4da2ff" alt="Email IA e Sistemas" />
   </a>
-  <a href="mailto:contato.zackstudio@gmail.com">
-    <img src="https://img.shields.io/badge/TI%20%26%20Opera%C3%A7%C3%B5es-contato.zackstudio%40gmail.com-0b0f15?style=for-the-badge&logo=gmail&logoColor=9ccbff" alt="Email TI e Operações" />
+  <a href="mailto:contato.zacklab@gmail.com">
+    <img src="https://img.shields.io/badge/TI%20%26%20Opera%C3%A7%C3%B5es-contato.zacklab%40gmail.com-0b0f15?style=for-the-badge&logo=gmail&logoColor=9ccbff" alt="Email TI e Operações" />
   </a>
 </p>
 
