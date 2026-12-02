@@ -8,7 +8,7 @@
   <a href="https://zackstudios.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-zackstudios.vercel.app-1d63ed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio Zack Studios" />
   </a>
-  <a href="https://gotham-os-lemon.vercel.app" target="_blank">
+  <a href="https://gothamos-neural-studio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/GothamOS-Live%20Demo-facc15?style=for-the-badge&logo=openai&logoColor=09090b" alt="GothamOS Demo" />
   </a>
   <a href="https://www.linkedin.com/in/isaac-lamego-silva-718343252/" target="_blank">
@@ -57,7 +57,7 @@ Autodidata e neurodivergente, transformo processos, dados e regras de negócio e
       </p>
       <p>
         <a href="https://github.com/zackdartdev/gotham-os"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-gotham--os-0b0f15?style=flat-square&logo=github&logoColor=facc15" alt="GothamOS Repo"/></a>
-        <a href="https://gotham-os-lemon.vercel.app"><img src="https://img.shields.io/badge/Demo-gotham--os--lemon.vercel.app-facc15?style=flat-square&logo=vercel&logoColor=09090b" alt="GothamOS Live"/></a>
+        <a href="https://gothamos-neural-studio.vercel.app"><img src="https://img.shields.io/badge/Demo-gothamos--neural--studio.vercel.app-facc15?style=flat-square&logo=vercel&logoColor=09090b" alt="GothamOS Live"/></a>
       </p>
     </td>
     <td width="50%" valign="top">
