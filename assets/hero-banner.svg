@@ -87,7 +87,7 @@
 
       <text x="840" y="110" fill="#4da2ff" font-size="11" class="mono">$ zack --ecosystem --status</text>
       <text x="840" y="134" fill="#7d8799" font-size="11" class="mono">[HUB] </text>
-      <text x="892" y="134" fill="#fdba74" font-size="11" class="mono">FFive Hub · 11 áreas modulares</text>
+      <text x="892" y="134" fill="#fdba74" font-size="11" class="mono">FFive Hub · 12 áreas modulares</text>
       <text x="840" y="156" fill="#7d8799" font-size="11" class="mono">[AI]  </text>
       <text x="892" y="156" fill="#9ccbff" font-size="11" class="mono">GothamOS · LLM Local &amp; RAG</text>
       <text x="840" y="178" fill="#7d8799" font-size="11" class="mono">[ERP] </text>
