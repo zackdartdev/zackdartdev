@@ -1,12 +1,15 @@
 <div align="center">
   <a href="https://zacklab.vercel.app" target="_blank">
-    <img src="./assets/hero-banner.svg" alt="ZackLab — Isaac Lamego | TI, IA local e automação" width="100%" />
+    <img src="./assets/hero-banner.svg" alt="ZackLab — Sistemas, IA local e gestão" width="100%" />
   </a>
 </div>
 
 <p align="center">
+  <a href="https://analystzack-dev.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-analystzack--dev.vercel.app-0b0f15?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
+  </a>
   <a href="https://zacklab.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-zacklab.vercel.app-1d63ed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio ZackLab" />
+    <img src="https://img.shields.io/badge/ZackLab-zacklab.vercel.app-1d63ed?style=for-the-badge&logo=vercel&logoColor=white" alt="ZackLab" />
   </a>
   <a href="https://ffive-hub.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/FFive%20Hub-ffive--hub.vercel.app-ea580c?style=for-the-badge&logo=vercel&logoColor=white" alt="FFive Hub" />
@@ -14,31 +17,21 @@
   <a href="https://gothamos-neural-studio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/GothamOS-Live%20Demo-facc15?style=for-the-badge&logo=openai&logoColor=09090b" alt="GothamOS Demo" />
   </a>
-  <a href="https://www.linkedin.com/in/isaac-lamego-silva-718343252/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Isaac%20Lamego-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://wa.me/5521990315582" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Falar%20Agora-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="mailto:neuroforgezack@gmail.com">
-    <img src="https://img.shields.io/badge/IA%20%26%20Sistemas-neuroforgezack%40gmail.com-0b0f15?style=for-the-badge&logo=gmail&logoColor=4da2ff" alt="Email IA e Sistemas" />
-  </a>
   <a href="mailto:contato.zacklab@gmail.com">
-    <img src="https://img.shields.io/badge/TI%20%26%20Opera%C3%A7%C3%B5es-contato.zacklab%40gmail.com-0b0f15?style=for-the-badge&logo=gmail&logoColor=9ccbff" alt="Email TI e Operações" />
+    <img src="https://img.shields.io/badge/Contato-contato.zacklab%40gmail.com-0b0f15?style=for-the-badge&logo=gmail&logoColor=9ccbff" alt="Email ZackLab" />
   </a>
 </p>
 
 ---
 
-### `//` Sobre Mim
+### `//` Sobre
 
-Sou **Isaac Lamego Silva** (23 anos, Rio de Janeiro — RJ), **Fundador da [ZackLab](https://zacklab.vercel.app)** e **Analista de TI & Operações Estratégicas**.
+Fundador da **[ZackLab](https://zacklab.vercel.app)** — entusiasta de tecnologia, gestão, inteligência artificial local e automação. Construo sistemas, workspaces corporativos e ferramentas práticas que simplificam operações e transformam dados dispersos em decisão.
 
-Autodidata e neurodivergente, transformo processos, dados e regras de negócio em sistemas que funcionam — unindo **engenharia de software**, **IA local com privacidade (LGPD)**, **automação operacional** e **visão executiva de gestão**. Formado em **Análise e Desenvolvimento de Sistemas (IBMR)**, cursando **MBA em Gestão Empresarial e Estratégia Competitiva (HSMu)** e entusiasta de **Neurociência e Neurotecnologia** aplicada à cognição e tomada de decisão.
-
-- 🔭 **Atuação atual:** Engenharia de LLM & agentes locais, automação de processos, ERPs (`Protheus`, `Tasy`, `Sênior`, `4medic`) e produtos digitais sob medida.
-- 🧠 **Pesquisa & Produtos:** Construindo o **GothamOS** (camada executiva de IA local), o **FFive Hub** (workspace corporativo modular de 11 áreas: Engenharia, Arquitetura, SINAPI/BDI, Agronegócio, SAP, PCP/PCM, Controladoria e Auditoria) e o **Sly** (hub de performance cognitiva e neurotecnologia).
-- 🌍 **Operação:** 100% remoto · Português nativo & Inglês avançado · clientes no **Brasil, EUA, Portugal, Suíça, Alemanha e França**.
+- 💻 **Sistemas & Operações:** Desenvolvimento de plataformas sob medida, agentes de IA local com privacidade (LGPD), automação de processos e integração de ERPs (`SAP`, `Protheus`, `Tasy`, `Sênior`, `4medic`).
+- 📊 **Gestão & Finanças:** Especializando-me com **MBA em Controladoria e Finanças Corporativas (IBMR)** — conectando arquitetura de software com controladoria, orçamento e auditoria.
+- 🧠 **Neurociência & Neurotecnologia:** Entusiasta de neurociência e neurotecnologia aplicada à cognição e tomada de decisão, desenvolvendo aplicações voltadas a foco, clareza mental e performance cognitiva.
+- 🚀 **Produtos em construção:** **FFive Hub** (workspace corporativo modular), **GothamOS** (IA local para decisão) e **Sly** (neurotecnologia & performance cognitiva).
 
 <br/>
 
@@ -92,14 +85,14 @@ Autodidata e neurodivergente, transformo processos, dados e regras de negócio e
 
 ---
 
-### `//` Especialidades & Consultoria
+### `//` Especialidades & Sistemas
 
-| Frente | O que eu desenho e coloco em produção |
+| Frente | O que eu construo e coloco em produção |
 | :--- | :--- |
 | **🤖 IA Local & Engenharia de LLM** | Agentes autônomos, modelos locais (`Qwen`, `Ollama`, `LM Studio`), RAG, saídas estruturadas e pipelines `0 bytes cloud` com adequação LGPD. |
-| **⚙️ Automação & Auditoria de Processos** | Mapeamento ponta a ponta, conciliação financeira/fiscal automatizada, agendas e repasses, monitoramento em tempo real e redução de retrabalho. |
-| **🏢 ERPs & Business Intelligence** | Parametrização, integração e análise gerencial para **Protheus**, **Tasy**, **ERP Sênior** e **4medic**, com dashboards executivos orientados à decisão. |
-| **💻 Software Sob Medida & Web** | Aplicações web reativas, HealthTech / gestão clínica, portais internos e landing pages de alta performance com foco em design, fluidez e conversão. |
+| **📊 Controladoria, Auditoria & Dados** | Substituição de planilhas Excel por painéis personalizados, DRE por centro de custo, conciliação automatizada e relatórios auditáveis em CSV/JSON. |
+| **🏢 ERPs & Integrações** | Integração, automação e análise gerencial para **SAP OData**, **Protheus**, **Tasy**, **ERP Sênior** e **4medic**, além de conectores open-source (`ERPNext`, `n8n`). |
+| **💻 Software Sob Medida & Web** | Workspaces corporativos, PWAs, aplicações de neurotecnologia e interfaces de alta performance com foco em design, fluidez e usabilidade. |
 
 ---
 
@@ -139,28 +132,19 @@ Autodidata e neurodivergente, transformo processos, dados e regras de negócio e
 </p>
 
 <p align="left">
-  <strong>ERPs, Governança & Operações</strong><br/>
+  <strong>ERPs, Controladoria & Operações</strong><br/>
+  <img src="https://img.shields.io/badge/SAP%20OData-0b0f15?style=for-the-badge&labelColor=ea580c" alt="SAP OData"/>
   <img src="https://img.shields.io/badge/TOTVS%20Protheus-0b0f15?style=for-the-badge&labelColor=1d63ed" alt="Protheus"/>
   <img src="https://img.shields.io/badge/Tasy%20HealthTech-0b0f15?style=for-the-badge&labelColor=1d63ed" alt="Tasy"/>
   <img src="https://img.shields.io/badge/ERP%20S%C3%AAnior-0b0f15?style=for-the-badge&labelColor=1d63ed" alt="ERP Sênior"/>
   <img src="https://img.shields.io/badge/4medic-0b0f15?style=for-the-badge&labelColor=1d63ed" alt="4medic"/>
-  <img src="https://img.shields.io/badge/Notion-0b0f15?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/>
   <img src="https://img.shields.io/badge/LGPD%20Compliance-0b0f15?style=for-the-badge&logo=letsencrypt&logoColor=4ade80" alt="LGPD"/>
 </p>
 
 ---
 
-### `//` Experiência & Formação
-
-- **Fundador** — **ZackLab** · Consultoria de TI, IA local, automação de processos, integração de ERPs e desenvolvimento sob medida.
-- **Analista de TI, Processos e Suporte Administrativo** — **SkyVision Creative Studio** *(Jun 2024 – Set 2026)* · Infraestrutura de TI para operação internacional, automações, lançamentos digitais, engenharia de prompt e documentação no Notion.
-- **MBA em Gestão Empresarial e Estratégia Competitiva** — **HSM University (HSMu)** · *Business Agility, Inteligência Competitiva, Liderança e Decisão Orientada a Dados.*
-- **Análise e Desenvolvimento de Sistemas (ADS)** — **Centro Universitário IBMR** · *+ Unidade Curricular Complementar em Processos Gerenciais & Qualidade.*
-
----
-
 <div align="center">
   <a href="https://zacklab.vercel.app" target="_blank">
-    <img src="./assets/footer-banner.svg" alt="ZackLab — Do diagnóstico à execução, sem caixa-preta." width="100%" />
+    <img src="./assets/footer-banner.svg" alt="ZackLab — Sistemas, IA local e decisão orientada a dados." width="100%" />
   </a>
 </div>
