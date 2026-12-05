@@ -8,6 +8,9 @@
   <a href="https://zacklab.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-zacklab.vercel.app-1d63ed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio ZackLab" />
   </a>
+  <a href="https://ffive-hub.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/FFive%20Hub-ffive--hub.vercel.app-ea580c?style=for-the-badge&logo=vercel&logoColor=white" alt="FFive Hub" />
+  </a>
   <a href="https://gothamos-neural-studio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/GothamOS-Live%20Demo-facc15?style=for-the-badge&logo=openai&logoColor=09090b" alt="GothamOS Demo" />
   </a>
@@ -34,7 +37,7 @@ Sou **Isaac Lamego Silva** (23 anos, Rio de Janeiro — RJ), **Fundador da [Zack
 Autodidata e neurodivergente, transformo processos, dados e regras de negócio em sistemas que funcionam — unindo **engenharia de software**, **IA local com privacidade (LGPD)**, **automação operacional** e **visão executiva de gestão**. Formado em **Análise e Desenvolvimento de Sistemas (IBMR)**, cursando **MBA em Gestão Empresarial e Estratégia Competitiva (HSMu)** e entusiasta de **Neurociência e Neurotecnologia** aplicada à cognição e tomada de decisão.
 
 - 🔭 **Atuação atual:** Engenharia de LLM & agentes locais, automação de processos, ERPs (`Protheus`, `Tasy`, `Sênior`, `4medic`) e produtos digitais sob medida.
-- 🧠 **Pesquisa & Produtos:** Construindo o **GothamOS** (camada executiva de IA local) e o **Sly** (hub de performance cognitiva e neurotecnologia).
+- 🧠 **Pesquisa & Produtos:** Construindo o **GothamOS** (camada executiva de IA local), o **FFive Hub** (workspace corporativo modular de 11 áreas: Engenharia, Arquitetura, SINAPI/BDI, Agronegócio, SAP, PCP/PCM, Controladoria e Auditoria) e o **Sly** (hub de performance cognitiva e neurotecnologia).
 - 🌍 **Operação:** 100% remoto · Português nativo & Inglês avançado · clientes no **Brasil, EUA, Portugal, Suíça, Alemanha e França**.
 
 <br/>
@@ -68,6 +71,20 @@ Autodidata e neurodivergente, transformo processos, dados e regras de negócio e
       </p>
       <p>
         <a href="https://zacklab.vercel.app"><img src="https://img.shields.io/badge/Acesso%20Antecipado-zacklab.vercel.app-e50914?style=flat-square&logo=vercel&logoColor=white" alt="Sly Early Access"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🟧 <a href="https://ffive-hub.vercel.app">FFive Hub &amp; FFive Intelligence</a> &nbsp;<code>SAAS CORPORATIVO · 11 ÁREAS MODULARES</code></h4>
+      <p>
+        <strong>Workspace corporativo unificado por profissão — substituindo planilhas Excel soltas por uma solução personalizada.</strong><br/>
+        Integra <strong>Engenharia Civil</strong> (obras em fases, Gantt, diário de obra, ART), <strong>Arquitetura</strong> (plantas BIM/CAD, RRT), <strong>Orçamento SINAPI/BDI</strong> (Curva ABC), <strong>Agronegócio &amp; Fazendas</strong> (talhões, safra, custo/ha, CAR), <strong>SAP S/4HANA</strong> (FI/CO/MM/PP/PM via OData + conectores open-source ERPNext e n8n), <strong>PCP/PCM</strong> (OEE, horímetros, MTBF/MTTR), <strong>Controladoria DRE</strong>, <strong>Auditoria</strong> e <strong>Documentação</strong> com filtros cruzados e exportação CSV/JSON. Acesso blindado no servidor por hash <code>scrypt</code> + códigos CSPRNG + cofre AES-256-GCM e CRM WhatsApp <strong>FFive Flux</strong>.
+      </p>
+      <p>
+        <a href="https://ffive-hub.vercel.app"><img src="https://img.shields.io/badge/Site-ffive--hub.vercel.app-ea580c?style=flat-square&logo=vercel&logoColor=white" alt="FFive Hub Site"/></a>
+        <a href="https://ffive-hub-app.vercel.app"><img src="https://img.shields.io/badge/Webapp-ffive--hub--app.vercel.app-18181b?style=flat-square&logo=nextdotjs&logoColor=white" alt="FFive Hub Webapp"/></a>
+        <a href="https://github.com/zackdartdev/ffive-hub"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-ffive--hub-0b0f15?style=flat-square&logo=github&logoColor=f97316" alt="FFive Hub Repo"/></a>
       </p>
     </td>
   </tr>
