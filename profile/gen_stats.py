@@ -1,6 +1,6 @@
-"""Gera os cards de atividade com dados reais da conta (inclui repositórios privados).
+"""Gera os cards de atividade com dados reais da conta conforme as permissões disponíveis.
 
-Requer GH_TOKEN: token pessoal (classic) com escopos `repo` e `read:user`.
+O token padrão do Actions permite consultar a atividade pública.
 """
 import json
 import os
@@ -116,9 +116,9 @@ def stats_card(d):
     W, H = 880, 170
     tiles = [
         (fmt(d["total"]), "CONTRIBUIÇÕES", f"desde {d['since']}", CRIMSON),
-        (fmt(d["commits"]), "COMMITS", "inclui privados", GOLD),
+        (fmt(d["commits"]), "COMMITS", "desde a criação", GOLD),
         (fmt(d["last_year"]), "NO ÚLTIMO ANO", "contribuições", MATCHA),
-        (fmt(d["repos"]), "REPOSITÓRIOS", "públicos e privados", SAKURA),
+        (fmt(d["repos"]), "REPOSITÓRIOS", "visíveis à API", SAKURA),
     ]
     tw, gap = 205, 20
     out = []
@@ -144,7 +144,7 @@ def langs_card(d, limit=7):
         langs = langs + [["Outras", "#4a3f37", rest]]
     out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="6" fill="{PANEL}" stroke="{BORDER}"/>',
            text(24, 38, "LINGUAGENS MAIS USADAS", 11.5, CRIMSON, MONO, 700, "start", 'letter-spacing="2"'),
-           text(W - 24, 38, "média entre os projetos · inclui privados", 11.5, MUTED, MONO, 400, "end"),
+           text(W - 24, 38, "média por projeto", 11.5, MUTED, MONO, 400, "end"),
            f'<clipPath id="bar"><rect x="24" y="54" width="{W-48}" height="12" rx="6"/></clipPath>',
            f'<rect x="24" y="54" width="{W-48}" height="12" rx="6" fill="#1f1815"/>']
     x, bw = 24.0, W - 48

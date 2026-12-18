@@ -30,9 +30,9 @@ def wrap(s, n):
 # ----------------------------------------------------------------- header
 PHRASES = [
     "rodando LLMs locais com Qwen e Ollama",
-    "integrando SAP, Protheus e Tasy",
+    "conectando APIs com OAuth 2.0",
     "trocando planilhas por painéis auditáveis",
-    "construindo o FFive Hub e o GothamOS",
+    "desenvolvendo o Shu Island e o FFive Hub",
 ]
 
 
@@ -148,7 +148,7 @@ def header():
 
 {text(60, 251, "刀", 20, CRIMSON, SERIF_JP, 900)}
 {typed}
-{text(62, 300, "「 sem mestre, sem nuvem 」", 15, TEXT, SERIF_JP, 600, "start", 'opacity=".85"')}
+{text(62, 300, "「 do processo ao código 」", 15, TEXT, SERIF_JP, 600, "start", 'opacity=".85"')}
 {text(62, 326, "IA LOCAL · ERPs · CONTROLADORIA · AUTOMAÇÃO", 12, MUTED, MONO, 400, "start", 'letter-spacing="2.5"')}
 </g>
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="10" fill="none" stroke="{BORDER}"/>
