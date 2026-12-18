@@ -23,4 +23,6 @@ less|moins|menos|menos|weniger
 more|plus|más|mais|mehr
 height = daily contributions|hauteur = contributions du jour|altura = aportes diarios|altura = contribuições do dia|Höhe = Beiträge pro Tag
 in 3D|en 3D|en 3D|em 3D|in 3D
+over the past year|sur un an|en el último año|no último ano|im letzten Jahr
+repositories|dépôts|repositorios|repositórios|Repositorys
 Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec Mon Wed Fri|jan fév mar avr mai jun jul aoû sep oct nov déc lun mer ven|ene feb mar abr may jun jul ago sep oct nov dic lun mié vie|jan fev mar abr mai jun jul ago set out nov dez seg qua sex|Jan Feb Mär Apr Mai Jun Jul Aug Sep Okt Nov Dez Mo Mi Fr
