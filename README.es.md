@@ -16,7 +16,7 @@
 ## <img src="profile/i18n/es/title-about.svg" width="880" alt="01 / Sobre mí" />
 
 <p align="center">
-  <img src="profile/i18n/es/about-card.svg" width="880" alt="Soy Isaac Lamego Silva, analista de integración y fundador de ZackLab. Creo APIs, conecto sistemas ERP e integro modelos locales con herramientas. En Shu Island, autorizas cada llamada a una herramienta antes de su ejecución." />
+  <img src="profile/i18n/es/about-card.svg" width="880" alt="Soy Zack, analista de integración y fundador de ZackLab. Creo APIs, conecto sistemas ERP e integro modelos locales con herramientas. En Shu Island, autorizas cada llamada a una herramienta antes de su ejecución." />
 </p>
 
 ## <img src="profile/i18n/es/title-wins.svg" width="880" alt="02 / En cifras" />

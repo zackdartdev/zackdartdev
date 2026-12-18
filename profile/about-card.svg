@@ -8,7 +8,7 @@
 <text x="770" y="300" font-family="'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN','MS Mincho',serif" font-size="250" font-weight="900" fill="#d32638" text-anchor="middle" opacity=".07">侍</text>
 <rect x="0" y="-70" width="880" height="70" fill="url(#sc)"><animateTransform attributeName="transform" type="translate" values="0 0;0 400" dur="7s" repeatCount="indefinite"/></rect>
 </g>
-<text x="40" y="52" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#efe7da" text-anchor="start" >I&#x27;m Isaac Lamego Silva, a systems integration analyst and founder of ZackLab.</text>
+<text x="40" y="52" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#efe7da" text-anchor="start" >I&#x27;m Zack, a systems integration analyst and founder of ZackLab.</text>
 <text x="40" y="80" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#efe7da" text-anchor="start" >I build APIs, connect ERP systems and give local AI models access to tools.</text>
 <text x="40" y="108" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="400" fill="#efe7da" text-anchor="start" >In Shu Island, you approve each tool call before the model can run it.</text>
 <line x1="40" y1="134" x2="840" y2="134" stroke="#33261f"/><clipPath id="br40_134_90"><rect x="38" y="124" width="0" height="20"><animate attributeName="width" from="0" to="94" dur="0.8s" begin="0.3s" fill="freeze"/></rect></clipPath><path d="M40 134 C58.0 129.0 103.0 129.5 130.0 132.5 C103.0 136.5 62.5 137.0 40 134Z" fill="#d32638" clip-path="url(#br40_134_90)"/>

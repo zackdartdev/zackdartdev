@@ -13,7 +13,7 @@ In development|En développement|En desarrollo|Em construção|In Entwicklung
 Technologies|Technologies|Tecnologías|Tecnologias|Technologien
 Activity|Activité|Actividad|Atividade|Aktivität
 Contact|Contact|Contacto|Contato|Kontakt
-I'm Isaac Lamego Silva, a systems integration analyst and founder of ZackLab.|Je suis Isaac Lamego Silva, analyste en intégration et fondateur de ZackLab.|Soy Isaac Lamego Silva, analista de integración y fundador de ZackLab.|Sou Isaac Lamego Silva, analista de integração e fundador da ZackLab.|Ich bin Isaac Lamego Silva, Systemintegrator und Gründer von ZackLab.
+I'm Zack, a systems integration analyst and founder of ZackLab.|Je suis Zack, analyste en intégration et fondateur de ZackLab.|Soy Zack, analista de integración y fundador de ZackLab.|Sou Zack, analista de integração e fundador da ZackLab.|Ich bin Zack, Systemintegrator und Gründer von ZackLab.
 I build APIs, connect ERP systems and give local AI models access to tools.|Je crée des API, relie des ERP et connecte les modèles locaux à des outils.|Creo APIs, conecto sistemas ERP e integro modelos locales con herramientas.|Crio APIs, conecto ERPs e integro modelos locais de IA a ferramentas.|Ich entwickle APIs, verknüpfe ERP-Systeme und binde lokale KI an Tools an.
 In Shu Island, you approve each tool call before the model can run it.|Dans Shu Island, vous validez chaque appel d’outil avant son exécution.|En Shu Island, autorizas cada llamada a una herramienta antes de su ejecución.|No Shu Island, você confirma cada chamada de ferramenta antes da execução.|In Shu Island bestätigen Sie jeden Tool-Aufruf vor der Ausführung.
 WORK|ACTIVITÉ|TRABAJO|TRABALHO|ARBEIT

@@ -16,7 +16,7 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 / About" />
 
 <p align="center">
-  <img src="profile/about-card.svg" width="880" alt="I'm Isaac Lamego Silva, a systems integration analyst and founder of ZackLab. I build APIs, connect ERP systems and give local AI models access to tools. In Shu Island, you approve each tool call before the model can run it." />
+  <img src="profile/about-card.svg" width="880" alt="I'm Zack, a systems integration analyst and founder of ZackLab. I build APIs, connect ERP systems and give local AI models access to tools. In Shu Island, you approve each tool call before the model can run it." />
 </p>
 
 ## <img src="profile/title-wins.svg" width="880" alt="02 / By the numbers" />
