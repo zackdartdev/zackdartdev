@@ -9,7 +9,7 @@ import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from theme import BORDER, CYAN, GREEN, MONO, MUTED, PANEL, SANS, TEXT, VIOLET, svg, text
+from theme import BORDER, CRIMSON, GOLD, HEAT, MATCHA, MONO, MUTED, PANEL, SAKURA, SANS, TEXT, svg, text
 
 OUT = Path(__file__).parent
 USER = os.environ.get("GH_USER", "zackdartdev")
@@ -115,10 +115,10 @@ def fmt(n):
 def stats_card(d):
     W, H = 880, 170
     tiles = [
-        (fmt(d["total"]), "CONTRIBUIÇÕES", f"desde {d['since']}", VIOLET),
-        (fmt(d["commits"]), "COMMITS", "inclui privados", CYAN),
-        (fmt(d["last_year"]), "NO ÚLTIMO ANO", "contribuições", GREEN),
-        (fmt(d["repos"]), "REPOSITÓRIOS", "públicos e privados", "#f472b6"),
+        (fmt(d["total"]), "CONTRIBUIÇÕES", f"desde {d['since']}", CRIMSON),
+        (fmt(d["commits"]), "COMMITS", "inclui privados", GOLD),
+        (fmt(d["last_year"]), "NO ÚLTIMO ANO", "contribuições", MATCHA),
+        (fmt(d["repos"]), "REPOSITÓRIOS", "públicos e privados", SAKURA),
     ]
     tw, gap = 205, 20
     out = []
@@ -127,7 +127,7 @@ def stats_card(d):
         dl = 0.15 + i * 0.15
         out.append(f"""<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="{dl:.2f}s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur=".5s" begin="{dl:.2f}s" fill="freeze"/>
-<rect x="{x+.5}" y=".5" width="{tw-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>
+<rect x="{x+.5}" y=".5" width="{tw-1}" height="{H-1}" rx="6" fill="{PANEL}" stroke="{BORDER}"/>
 <rect x="{x+20}" y="22" width="26" height="4" rx="2" fill="{c}"/>
 {text(x+20, 92, num, 46, TEXT, SANS, 800, "start", 'letter-spacing="-1"')}
 {text(x+20, 124, lab, 11.5, c, MONO, 700, "start", 'letter-spacing="2"')}
@@ -141,12 +141,12 @@ def langs_card(d, limit=7):
     langs = d["langs"][:limit]
     rest = 100 - sum(l[2] for l in langs)
     if rest > 0.5:
-        langs = langs + [["Outras", "#3b4058", rest]]
-    out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>',
-           text(24, 38, "LINGUAGENS MAIS USADAS", 11.5, VIOLET, MONO, 700, "start", 'letter-spacing="2"'),
+        langs = langs + [["Outras", "#4a3f37", rest]]
+    out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="6" fill="{PANEL}" stroke="{BORDER}"/>',
+           text(24, 38, "LINGUAGENS MAIS USADAS", 11.5, CRIMSON, MONO, 700, "start", 'letter-spacing="2"'),
            text(W - 24, 38, "média entre os projetos · inclui privados", 11.5, MUTED, MONO, 400, "end"),
            f'<clipPath id="bar"><rect x="24" y="54" width="{W-48}" height="12" rx="6"/></clipPath>',
-           f'<rect x="24" y="54" width="{W-48}" height="12" rx="6" fill="#1b1f2e"/>']
+           f'<rect x="24" y="54" width="{W-48}" height="12" rx="6" fill="#1f1815"/>']
     x, bw = 24.0, W - 48
     segs = []
     for i, (name, color, pct) in enumerate(langs):
@@ -170,7 +170,7 @@ def heatmap(d):
     cal = d["calendar"][-53:]
     cell, gap = 12, 3
     x0, y0 = 52, 66
-    levels = ["#1b1f2e", "#3b2a6b", "#5b3fb0", "#8b6cf0", "#c4b5fd"]
+    levels = HEAT
     mx = max([c for w in cal for _, c in w] + [1])
 
     def lvl(c):
@@ -179,8 +179,8 @@ def heatmap(d):
         r = c / mx
         return 1 if r <= .15 else 2 if r <= .35 else 3 if r <= .65 else 4
 
-    out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>',
-           text(24, 38, "CONTRIBUIÇÕES NO ÚLTIMO ANO", 11.5, VIOLET, MONO, 700, "start", 'letter-spacing="2"'),
+    out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="6" fill="{PANEL}" stroke="{BORDER}"/>',
+           text(24, 38, "CONTRIBUIÇÕES NO ÚLTIMO ANO", 11.5, CRIMSON, MONO, 700, "start", 'letter-spacing="2"'),
            f'<text x="{W-24}" y="38" text-anchor="end" font-family="{MONO}" font-size="12.5">'
            f'<tspan fill="{TEXT}" font-weight="700">{fmt(d["last_year"])}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>']
     meses = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
@@ -241,7 +241,7 @@ def heatmap_3d(d):
     def pts(*ps):
         return " ".join(f"{x:.1f},{y:.1f}" for x, y in ps)
 
-    levels = ["#1b1f2e", "#3b2a6b", "#5b3fb0", "#8b6cf0", "#c4b5fd"]
+    levels = HEAT
 
     def lvl(c):
         if c == 0:
@@ -256,15 +256,15 @@ def heatmap_3d(d):
         side = pts(P(a + S, b, 0), P(a + S, b + S, 0), P(a + S, b + S, h), P(a + S, b, h))
         return top, front, side
 
-    out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="12" fill="{PANEL}" stroke="{BORDER}"/>',
-           text(24, 38, "CONTRIBUIÇÕES NO ÚLTIMO ANO · 3D", 11.5, VIOLET, MONO, 700, "start", 'letter-spacing="2"'),
+    out = [f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="6" fill="{PANEL}" stroke="{BORDER}"/>',
+           text(24, 38, "CONTRIBUIÇÕES NO ÚLTIMO ANO · 3D", 11.5, CRIMSON, MONO, 700, "start", 'letter-spacing="2"'),
            f'<text x="{W-24}" y="38" text-anchor="end" font-family="{MONO}" font-size="12.5">'
            f'<tspan fill="{TEXT}" font-weight="700">{fmt(d["last_year"])}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>']
 
     # chão: sombra suave sob a grade
     n = len(cal)
     out.append(f'<polygon points="{pts(P(-.3, -.3), P(n + .1, -.3), P(n + .1, 7.1), P(-.3, 7.1))}" '
-               f'fill="#0d0f16" stroke="{BORDER}" stroke-width="1"/>')
+               f'fill="#0f0b0a" stroke="{BORDER}" stroke-width="1"/>')
 
     # ordem do pintor: de trás (w+d pequeno) para a frente
     cells = []
@@ -311,8 +311,8 @@ def heatmap_3d(d):
     for _, c in days:
         cur = cur + 1 if c else 0
         best = max(best, cur)
-    info = [(f"{active}", "dias ativos", CYAN), (f"{best} dias", "maior sequência", GREEN),
-            (f"{d['last_year'] / max(active, 1):.1f}".replace(".", ","), "média por dia ativo", VIOLET)]
+    info = [(f"{active}", "dias ativos", GOLD), (f"{best} dias", "maior sequência", MATCHA),
+            (f"{d['last_year'] / max(active, 1):.1f}".replace(".", ","), "média por dia ativo", CRIMSON)]
     for i, (num, lab, col) in enumerate(info):
         x = 24 + i * 140
         out.append(f'<rect x="{x}" y="58" width="18" height="3" rx="1.5" fill="{col}"/>'

@@ -1,13 +1,13 @@
 <div align="center">
 
-<a href="https://zacklab.vercel.app"><img src="profile/header.svg" width="100%" alt="Zack — fundador da ZackLab: sistemas, IA local e gestão" /></a>
+<a href="https://zacklab.vercel.app"><img src="profile/header.svg" width="100%" alt="Zack — ronin da ZackLab: sistemas, IA local e gestão" /></a>
 
 <br/>
 
-<a href="https://analystzack-dev.vercel.app"><img src="https://img.shields.io/badge/PORTFÓLIO-11131b?style=for-the-badge&logo=vercel&logoColor=a78bfa" alt="Portfólio" /></a>
-<a href="https://zacklab.vercel.app"><img src="https://img.shields.io/badge/ZACKLAB-a78bfa?style=for-the-badge&logo=vercel&logoColor=0a0b10" alt="ZackLab" /></a>
-<a href="https://gothamos-neural-studio.vercel.app"><img src="https://img.shields.io/badge/GOTHAMOS%20DEMO-11131b?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GothamOS Demo" /></a>
-<a href="mailto:contato.zacklab@gmail.com"><img src="https://img.shields.io/badge/CONTATO-11131b?style=for-the-badge&logo=gmail&logoColor=4ade80" alt="E-mail" /></a>
+<a href="https://analystzack-dev.vercel.app"><img src="https://img.shields.io/badge/PORTFÓLIO-14100e?style=for-the-badge&logo=vercel&logoColor=d32638" alt="Portfólio" /></a>
+<a href="https://zacklab.vercel.app"><img src="https://img.shields.io/badge/ZACKLAB-d32638?style=for-the-badge&logo=vercel&logoColor=efe7da" alt="ZackLab" /></a>
+<a href="https://gothamos-neural-studio.vercel.app"><img src="https://img.shields.io/badge/GOTHAMOS%20DEMO-14100e?style=for-the-badge&logo=github&logoColor=d4a64a" alt="GothamOS Demo" /></a>
+<a href="mailto:contato.zacklab@gmail.com"><img src="https://img.shields.io/badge/CONTATO-14100e?style=for-the-badge&logo=gmail&logoColor=9fb27c" alt="E-mail" /></a>
 
 </div>
 
@@ -47,16 +47,16 @@
   <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,tailwind,threejs,vite,kotlin,dart,git,github,githubactions,vercel,vscode&theme=dark&perline=8" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind, Three.js, Vite, Kotlin, Dart, Git, GitHub, GitHub Actions, Vercel e VS Code" />
 </p>
 
-◆ **IA LOCAL, DADOS E AUTOMAÇÃO**<br>
+⛩ **IA LOCAL, DADOS E AUTOMAÇÃO**<br>
 <kbd>Ollama</kbd> <kbd>Qwen</kbd> <kbd>LM Studio</kbd> <kbd>Python</kbd> <kbd>RAG</kbd> <kbd>Agentes</kbd> <kbd>n8n</kbd>
 
-◆ **FRONTEND, MOTION E INTERFACES**<br>
+⛩ **FRONTEND, MOTION E INTERFACES**<br>
 <kbd>React 19</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Tailwind</kbd> <kbd>Framer Motion</kbd> <kbd>Three.js</kbd> <kbd>GSAP</kbd> <kbd>Vite</kbd> <kbd>Radix UI</kbd>
 
-◆ **BACKEND, MOBILE E ENGENHARIA**<br>
+⛩ **BACKEND, MOBILE E ENGENHARIA**<br>
 <kbd>Node.js</kbd> <kbd>JavaScript</kbd> <kbd>Kotlin</kbd> <kbd>Dart</kbd> <kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Vercel</kbd>
 
-◆ **ERPs, CONTROLADORIA E OPERAÇÕES**<br>
+⛩ **ERPs, CONTROLADORIA E OPERAÇÕES**<br>
 <kbd>SAP OData</kbd> <kbd>TOTVS Protheus</kbd> <kbd>Tasy</kbd> <kbd>ERP Sênior</kbd> <kbd>4medic</kbd> <kbd>ERPNext</kbd> <kbd>LGPD</kbd>
 
 ## <img src="profile/title-stats.svg" width="880" alt="06 / Atividade" />
