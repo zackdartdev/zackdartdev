@@ -134,7 +134,7 @@ def header():
 {hanko(1124, 196, 52, "侍道")}
 
 <circle cx="66" cy="52" r="4.5" fill="{CRIMSON}"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
-{text(80, 57, "~/zackdartdev  ·  浪人  ·  100% remoto", 12.5, MUTED, MONO, 400, "start", 'letter-spacing="1.5"')}
+{text(80, 57, "~/zackdartdev  ·  浪人  ·  Uberlândia, MG", 12.5, MUTED, MONO, 400, "start", 'letter-spacing="1.5"')}
 
 <g clip-path="url(#rv)">
 {text(58, 152, "Zack", 96, "url(#name)", SERIF_JP, 900, "start", 'letter-spacing="-1"')}
@@ -144,7 +144,7 @@ def header():
 </g>
 {brush(60, 178, 240, CRIMSON, 7, .9, 1)}
 <circle cx="318" cy="176" r="4" fill="{GOLD}" opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.8s" fill="freeze"/></circle>
-{text(62, 212, "FUNDADOR · ZACKLAB   /   MBA CONTROLADORIA · IBMR", 14, GOLD, MONO, 600, "start", 'letter-spacing="2.5"')}
+{text(62, 212, "FUNDADOR · ZACKLAB   /   INTEGRAÇÃO DE SISTEMAS", 14, GOLD, MONO, 600, "start", 'letter-spacing="2.5"')}
 
 {text(60, 251, "刀", 20, CRIMSON, SERIF_JP, 900)}
 {typed}

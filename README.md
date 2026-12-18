@@ -1,92 +1,62 @@
-<div align="center">
+[![Zack · Integração de sistemas e IA local](profile/header.svg)](https://zacklab.vercel.app)
 
-<a href="https://zacklab.vercel.app"><img src="profile/header.svg" width="100%" alt="Zack — ronin da ZackLab: sistemas, IA local e gestão" /></a>
+# Isaac Lamego Silva
 
-<br/>
+Analista de integração de sistemas e fundador da [ZackLab](https://zacklab.vercel.app). Trabalho com APIs, ERPs e IA local.
 
-<a href="https://analystzack-dev.vercel.app"><img src="https://img.shields.io/badge/PORTFÓLIO-14100e?style=for-the-badge&logo=vercel&logoColor=d32638" alt="Portfólio" /></a>
-<a href="https://zacklab.vercel.app"><img src="https://img.shields.io/badge/ZACKLAB-d32638?style=for-the-badge&logo=vercel&logoColor=efe7da" alt="ZackLab" /></a>
-<a href="https://gothamos-neural-studio.vercel.app"><img src="https://img.shields.io/badge/GOTHAMOS%20DEMO-14100e?style=for-the-badge&logo=github&logoColor=d4a64a" alt="GothamOS Demo" /></a>
-<a href="mailto:contato.zacklab@gmail.com"><img src="https://img.shields.io/badge/CONTATO-14100e?style=for-the-badge&logo=gmail&logoColor=9fb27c" alt="E-mail" /></a>
+[Portfólio](https://analystzack-dev.vercel.app) · [Projetos da ZackLab](https://github.com/zackdartdev/zacklab-site) · [Contato](mailto:contato.zacklab@gmail.com)
 
-</div>
+## Quando uma integração terminou?
 
-## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
+Enviei uma página para traduzir. O servidor respondeu com sucesso e me devolveu um identificador. Posso mostrar a tradução?
 
-<p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Fundador da ZackLab. Construo sistemas, workspaces corporativos e agentes de IA local que simplificam operações e transformam dados dispersos em decisão." />
-</p>
+Ainda não. No **Zenith**, esse identificador só diz que o servidor aceitou o trabalho. O cliente Kotlin guarda o ID, consulta o andamento e aumenta o intervalo entre consultas até encontrar o resultado ou atingir o limite de espera. Se a rede cair depois do envio, repetir o upload pode criar outro trabalho.
 
-## <img src="profile/title-wins.svg" width="880" alt="02 / Em números" />
+É a pergunta que levo para um projeto de ERP também. Quando alguém diz que uma nota foi integrada, quero saber se ela chegou à fila, se passou pelas regras fiscais ou se o lançamento já aparece na controladoria. Cada resposta muda o que o sistema precisa registrar e o que o suporte deve conferir.
 
-<p align="center">
-  <img src="profile/achievements.svg" width="880" alt="30+ empresas atendidas, R$ 75k de orçamento defendido, 6 países, 0 bytes na nuvem" />
-</p>
+## Projetos e decisões de engenharia
 
-## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos em destaque" />
+| Projeto | Problema que resolvi | O que dá para consultar |
+| --- | --- | --- |
+| **Shu Island** · Electron, TypeScript, Node.js | Como dar ferramentas a um modelo local sem entregar a decisão a ele? O cliente MCP apresenta a chamada para confirmação. As integrações com Google Calendar, Tasks, Drive e Notion usam OAuth 2.0. | [Instalação e uso](https://github.com/zackdartdev/heyshu) · [Versões](https://github.com/zackdartdev/heyshu/releases) |
+| **FFive Hub** · Next.js, TypeScript | Uma sessão válida dá acesso a quais áreas? O servidor verifica o perfil. No módulo jurídico, o conector MCP só permite leitura. | [Módulos e acesso](https://github.com/zackdartdev/ffive-hub) |
+| **PulseTV** · JavaScript, Java, PostgreSQL | Como atender um player que pula para o meio de um vídeo? O proxy valida a solicitação e lê trechos do conteúdo. No Android, o app incorpora um servidor HTTP/JSON. | [Distribuição por plataforma](https://github.com/zackdartdev/pulsetv) |
+| **Zenith** · Kotlin, OkHttp | Como manter a leitura quando o serviço de tradução demora ou fica indisponível? Combinei envio multipart, consultas periódicas, cache e tradução local. | Código privado |
 
-<p align="center">
-  <a href="https://github.com/zackdartdev/ffive-hub"><img src="profile/project-ffive.svg" width="49%" alt="FFive Hub" /></a>
-  <a href="https://github.com/zackdartdev/heyshu"><img src="profile/project-shu.svg" width="49%" alt="Shu Island" /></a>
-  <a href="https://github.com/zackdartdev/pulsetv"><img src="profile/project-pulsetv.svg" width="49%" alt="PulseTV" /></a>
-  <a href="https://github.com/zackdartdev/ashos-tv"><img src="profile/project-ashos.svg" width="49%" alt="AshOS TV" /></a>
-  <a href="https://github.com/zackdartdev/zacklab-site"><img src="profile/project-zacklab.svg" width="49%" alt="ZackLab" /></a>
-  <a href="https://github.com/zackdartdev/PORTFOLIO"><img src="profile/project-portfolio.svg" width="49%" alt="Portfólio" /></a>
-</p>
+### Pelo terminal
 
-## <img src="profile/title-building.svg" width="880" alt="04 / Em construção" />
+Para ver o que foi distribuído na última versão do Shu Island, use a [GitHub CLI](https://cli.github.com/) autenticada.
 
-<p align="center">
-  <a href="https://github.com/zackdartdev/gotham-os"><img src="profile/project-gotham.svg" width="49%" alt="GothamOS: IA local para auditoria, contratos e ERPs" /></a>
-  <a href="https://zacklab.vercel.app"><img src="profile/project-sly.svg" width="49%" alt="Sly: neurotecnologia e performance cognitiva" /></a>
-</p>
+```sh
+# Mostra a versão e os nomes dos arquivos sem baixar o instalador
+gh release view -R zackdartdev/heyshu --json tagName,assets --jq '.tagName, .assets[].name'
+```
 
-## <img src="profile/title-stack.svg" width="880" alt="05 / Tecnologias" />
+## Tecnologias que uso
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,tailwind,threejs,vite,kotlin,dart,git,github,githubactions,vercel,vscode&theme=dark&perline=8" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind, Three.js, Vite, Kotlin, Dart, Git, GitHub, GitHub Actions, Vercel e VS Code" />
-</p>
+| Área | Ferramentas e práticas |
+| --- | --- |
+| Linguagens | JavaScript, TypeScript, Java, Kotlin, Python, SQL, PL/pgSQL e C# |
+| Aplicações | Node.js, Express, Next.js, React, Electron, Android e OkHttp |
+| Integração | HTTP/HTTPS, REST, JSON, WebSocket, APIs assíncronas, OAuth 2.0, MCP por stdio e Streamable HTTP |
+| Segurança e privacidade | HMAC-SHA256, scrypt, AES-256-GCM, controle de acesso por perfil, rate limiting e práticas de proteção de dados orientadas pela LGPD |
+| IA e automação | Ollama, llama.cpp, Qwen, Whisper, APIs compatíveis com OpenAI, agentes, RAG, saída estruturada e n8n |
+| Dados e BI | PostgreSQL, Supabase, Firebase, Firestore, Excel, Power Query, Power BI e Looker Studio |
+| Sistemas de gestão | Protheus, Senior, Tasy, 4medic e ERPNext. Conhecimento conceitual de SAP e painel de monitoramento de integrações OData/BAPI no FFive Hub |
+| Entrega e sustentação | Git, GitHub Actions, Vercel, diagnóstico de falhas e documentação de procedimentos no Notion |
 
-⛩ **IA LOCAL, DADOS E AUTOMAÇÃO**<br>
-<kbd>Ollama</kbd> <kbd>Qwen</kbd> <kbd>LM Studio</kbd> <kbd>Python</kbd> <kbd>RAG</kbd> <kbd>Agentes</kbd> <kbd>n8n</kbd>
+## Do processo ao código
 
-⛩ **FRONTEND, MOTION E INTERFACES**<br>
-<kbd>React 19</kbd> <kbd>Next.js</kbd> <kbd>TypeScript</kbd> <kbd>Tailwind</kbd> <kbd>Framer Motion</kbd> <kbd>Three.js</kbd> <kbd>GSAP</kbd> <kbd>Vite</kbd> <kbd>Radix UI</kbd>
+Na SkyVision, cuidei da infraestrutura de TI, de sites e de automações. Atendi mais de 30 empresas em seis países e participei da elaboração e defesa de um orçamento de R$ 75 mil. Hoje, na ZackLab, começo pelo fluxo de trabalho de quem vai usar o sistema. Mapeio as regras de negócio, defino os indicadores com a equipe e organizo as entregas com Lean e Kanban.
 
-⛩ **BACKEND, MOBILE E ENGENHARIA**<br>
-<kbd>Node.js</kbd> <kbd>JavaScript</kbd> <kbd>Kotlin</kbd> <kbd>Dart</kbd> <kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Vercel</kbd>
+Tecnólogo em Análise e Desenvolvimento de Sistemas pelo IBMR. Português nativo e inglês C2.
 
-⛩ **ERPs, CONTROLADORIA E OPERAÇÕES**<br>
-<kbd>SAP OData</kbd> <kbd>TOTVS Protheus</kbd> <kbd>Tasy</kbd> <kbd>ERP Sênior</kbd> <kbd>4medic</kbd> <kbd>ERPNext</kbd> <kbd>LGPD</kbd>
+<details>
+<summary>Atividade no GitHub</summary>
 
-## <img src="profile/title-stats.svg" width="880" alt="06 / Atividade" />
+![Estatísticas do perfil](profile/stats.svg)
+![Histórico de contribuições](profile/heatmap.svg)
 
-<p align="center">
-  <img src="profile/stats.svg" width="880" alt="Estatísticas do GitHub" />
-</p>
-<p align="center">
-  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas" />
-</p>
-<p align="center">
-  <img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
-</p>
-<p align="center">
-  <img src="profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D: a altura de cada dia mostra quantas contribuições houve" />
-</p>
+</details>
 
-## <img src="profile/title-contact.svg" width="880" alt="07 / Contato" />
-
-<div align="center">
-
-<p><em>Aberto a projetos, consultorias e boas conversas sobre IA local, gestão e tecnologia.</em></p>
-
-<a href="https://analystzack-dev.vercel.app">Portfólio</a> ·
-<a href="https://zacklab.vercel.app">ZackLab</a> ·
-<a href="mailto:contato.zacklab@gmail.com">contato.zacklab@gmail.com</a> ·
-<a href="https://github.com/zackdartdev?tab=repositories">Repositórios</a>
-
-<br/><br/>
-
-<img src="profile/footer.svg" width="100%" alt="Obrigado pela visita" />
-
-</div>
+![Obrigado pela visita](profile/footer.svg)
