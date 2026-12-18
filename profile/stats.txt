@@ -1,0 +1,26 @@
+en|fr|es|pt-BR|de
+CONTRIBUTIONS LAST YEAR|CONTRIBUTIONS SUR UN AN|CONTRIBUCIONES EN UN AÑO|CONTRIBUIÇÕES NO ÚLTIMO ANO|BEITRÄGE IM LETZTEN JAHR
+CONTRIBUTIONS|CONTRIBUTIONS|CONTRIBUCIONES|CONTRIBUIÇÕES|BEITRÄGE
+since creation|depuis la création|desde el inicio|desde a criação|seit Beginn
+since|depuis|desde|desde|seit
+PAST YEAR|SUR UN AN|ÚLTIMO AÑO|NO ÚLTIMO ANO|LETZTES JAHR
+REPOSITORIES|DÉPÔTS|REPOSITORIOS|REPOSITÓRIOS|REPOSITORYS
+visible to the API|visibles via l’API|visibles en la API|visíveis à API|über API sichtbar
+MOST USED LANGUAGES|LANGAGES LES PLUS UTILISÉS|LENGUAJES MÁS USADOS|LINGUAGENS MAIS USADAS|MEISTGENUTZTE SPRACHEN
+average per project|moyenne par projet|media por proyecto|média por projeto|Mittel je Projekt
+Other|Autres|Otros|Outras|Andere
+Languages|Langages|Lenguajes|Linguagens|Sprachen
+Statistics|Statistiques|Estadísticas|Estatísticas|Statistik
+contributions over the past year|contributions sur un an|contribuciones del último año|contribuições no último ano|Beiträge im letzten Jahr
+contributions|contributions|contribuciones|contribuições|Beiträge
+no contributions|aucune contribution|sin contribuciones|nenhuma contribuição|keine Beiträge
+contribution|contribution|contribución|contribuição|Beitrag
+active days|jours actifs|días activos|dias ativos|aktive Tage
+days|jours|días|dias|Tage
+longest streak|série record|racha más larga|maior sequência|längste Serie
+avg. per active day|moy. par jour actif|media por día activo|média por dia ativo|Ø je aktivem Tag
+less|moins|menos|menos|weniger
+more|plus|más|mais|mehr
+height = daily contributions|hauteur = contributions du jour|altura = aportes diarios|altura = contribuições do dia|Höhe = Beiträge pro Tag
+in 3D|en 3D|en 3D|em 3D|in 3D
+Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec Mon Wed Fri|jan fév mar avr mai jun jul aoû sep oct nov déc lun mer ven|ene feb mar abr may jun jul ago sep oct nov dic lun mié vie|jan fev mar abr mai jun jul ago set out nov dez seg qua sex|Jan Feb Mär Apr Mai Jun Jul Aug Sep Okt Nov Dez Mo Mi Fr

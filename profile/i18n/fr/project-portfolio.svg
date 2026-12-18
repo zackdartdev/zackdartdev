@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 186" width="430" height="186" role="img">
+<title>Portfolio: Projets, parcours professionnel et coordonnées.</title>
+<defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#9fb27c" stop-opacity="0"/><stop offset=".5" stop-color="#9fb27c"/><stop offset="1" stop-color="#9fb27c" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="430" height="186" rx="6"/></clipPath>
+<radialGradient id="gl" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#9fb27c" stop-opacity=".13"/><stop offset="1" stop-color="#9fb27c" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="429" height="185" rx="6" fill="#14100e" stroke="#33261f"/>
+<g clip-path="url(#c)">
+<rect width="430" height="186" fill="url(#gl)"/>
+<text x="360" y="204" font-family="'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN','MS Mincho',serif" font-size="150" font-weight="900" fill="#9fb27c" text-anchor="middle" opacity=".07">作</text>
+<rect x="-160" y="0" width="160" height="2" fill="url(#t)"><animate attributeName="x" values="-160;430;430" keyTimes="0;.6;1" dur="4s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="0" y="22" width="3" height="18" fill="#9fb27c"/>
+<text x="24" y="36" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#9fb27c" text-anchor="start" letter-spacing="2.5">PORTFOLIO</text>
+<text x="24" y="70" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="800" fill="#efe7da" text-anchor="start" >Portfolio</text>
+<rect x="336.8" y="20" width="69.2" height="22" rx="3" fill="#9fb27c" fill-opacity=".10" stroke="#9fb27c" stroke-opacity=".5"/>
+<circle cx="348.8" cy="31" r="3.5" fill="#9fb27c"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="377.4" y="35" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#9fb27c" text-anchor="middle" letter-spacing="1">PUBLIC</text>
+<text x="24" y="100" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#c4b9aa" text-anchor="start" >Projets, parcours professionnel et coordonnées.</text>
+<rect x="24" y="142" width="88" height="24" rx="3" fill="#9fb27c" fill-opacity=".10" stroke="#9fb27c" stroke-opacity=".5"/><text x="68.0" y="158.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#9fb27c" text-anchor="middle" >TypeScript</text><rect x="119" y="142" width="60" height="24" rx="3" fill="#9fb27c" fill-opacity=".10" stroke="#9fb27c" stroke-opacity=".5"/><text x="149.0" y="158.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="600" fill="#9fb27c" text-anchor="middle" >Vercel</text>
+</svg>

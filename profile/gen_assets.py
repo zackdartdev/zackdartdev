@@ -1,7 +1,4 @@
-"""Gera os SVGs estáticos do perfil (banner, títulos, cards) no tema ronin.
-
-Uso: python profile/gen_assets.py   (gera tudo dentro de profile/)
-"""
+"""Render the original ronin artwork with the selected profile strings."""
 from pathlib import Path
 
 from theme import (AMBER, BG, BLOOD, BORDER, CRIMSON, GOLD, KAKI, MATCHA, MONO, MUTED, PANEL,
@@ -28,13 +25,7 @@ def wrap(s, n):
 
 
 # ----------------------------------------------------------------- header
-PHRASES = [
-    "rodando LLMs locais com Qwen e Ollama",
-    "conectando APIs com OAuth 2.0",
-    "trocando planilhas por painéis auditáveis",
-    "desenvolvendo o Shu Island e o FFive Hub",
-]
-
+T = [row.split("|")[0] for row in (OUT / "translations.txt").read_text(encoding="utf8").splitlines()]
 
 def typer(phrases, x, y, size=19, char_w=11.3):
     """Frases que se digitam e se apagam em ciclo (clipPath animado)."""
@@ -100,7 +91,7 @@ def petals(n, w, h, seed=7):
 
 def header():
     W, H = 1200, 360
-    clips, typed = typer(PHRASES, 96, 250)
+    clips, typed = typer(T[2:6], 96, 250)
     body = f"""
 <defs>
   {seigaiha("wave", GOLD, .07, 20)}
@@ -144,16 +135,16 @@ def header():
 </g>
 {brush(60, 178, 240, CRIMSON, 7, .9, 1)}
 <circle cx="318" cy="176" r="4" fill="{GOLD}" opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".3s" begin="1.8s" fill="freeze"/></circle>
-{text(62, 212, "FUNDADOR · ZACKLAB   /   INTEGRAÇÃO DE SISTEMAS", 14, GOLD, MONO, 600, "start", 'letter-spacing="2.5"')}
+{text(62, 212, T[1].upper(), 14, GOLD, MONO, 600, "start", 'letter-spacing="2.5"')}
 
 {text(60, 251, "刀", 20, CRIMSON, SERIF_JP, 900)}
 {typed}
-{text(62, 300, "「 do processo ao código 」", 15, TEXT, SERIF_JP, 600, "start", 'opacity=".85"')}
-{text(62, 326, "IA LOCAL · ERPs · CONTROLADORIA · AUTOMAÇÃO", 12, MUTED, MONO, 400, "start", 'letter-spacing="2.5"')}
+{text(62, 300, "「 " + T[6] + " 」", 15, TEXT, SERIF_JP, 600, "start", 'opacity=".85"')}
+{text(62, 326, T[7], 12, MUTED, MONO, 400, "start", 'letter-spacing="2.5"')}
 </g>
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="10" fill="none" stroke="{BORDER}"/>
 """
-    save("header.svg", svg(W, H, body, "Zack — ronin da ZackLab: sistemas, IA local e gestão"))
+    save("header.svg", svg(W, H, body, T[1]))
 
 
 # ----------------------------------------------------------------- titles
@@ -179,17 +170,11 @@ def title(slug, num, cmd, tag, seal):
 # ----------------------------------------------------------------- about
 def about():
     W, H = 880, 330
-    para = [
-        "Fundador da ZackLab. Construo sistemas, workspaces corporativos e",
-        "agentes de IA local que simplificam operações e transformam dados",
-        "dispersos em decisão, com privacidade por design e LGPD.",
-    ]
+    para = T[15:18]
     rows = [
-        ("AGORA", "ZackLab — IA local, ERPs e software sob medida", CRIMSON),
-        ("ESTUDO", "MBA em Controladoria e Finanças Corporativas · IBMR", GOLD),
-        ("CONSTRUINDO", "FFive Hub, GothamOS e Sly", MATCHA),
-        ("INTERESSES", "Neurociência e neurotecnologia aplicadas à decisão", SAKURA),
-        ("IDIOMAS", "Português · Inglês · 100% remoto", KAKI),
+        (T[18], T[19], CRIMSON), (T[20], T[21], GOLD),
+        (T[22], "FFive Hub · GothamOS · Sly", MATCHA),
+        (T[23], T[24], SAKURA), (T[25], T[26], KAKI),
     ]
     out = [f"""<defs><clipPath id="c"><rect width="{W}" height="{H}" rx="6"/></clipPath>
 <linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CRIMSON}" stop-opacity="0"/><stop offset="1" stop-color="{CRIMSON}" stop-opacity=".07"/></linearGradient></defs>
@@ -200,7 +185,7 @@ def about():
 <rect x="0" y="-70" width="{W}" height="70" fill="url(#sc)"><animateTransform attributeName="transform" type="translate" values="0 0;0 {H+70}" dur="7s" repeatCount="indefinite"/></rect>
 </g>"""]
     for i, line in enumerate(para):
-        out.append(text(40, 52 + i * 28, line, 18, TEXT))
+        out.append(text(40, 52 + i * 28, line, 17, TEXT))
     out.append(f'<line x1="40" y1="134" x2="{W-40}" y2="134" stroke="{BORDER}"/>' + brush(40, 134, 90, CRIMSON, 5, .3, .8))
     for i, (k, v, c) in enumerate(rows):
         y = 172 + i * 32
@@ -211,17 +196,17 @@ def about():
             + text(64, y - 1, k, 12, c, MONO, 700, "start", 'letter-spacing="2"')
             + text(200, y, v, 16, TEXT)
             + "</g>")
-    save("about-card.svg", svg(W, H, "\n".join(out), "Sobre Zack"))
+    save("about-card.svg", svg(W, H, "\n".join(out), T[8] + " · Zack"))
 
 
 # ----------------------------------------------------------------- achievements
 def achievements():
     W, H = 880, 190
     cards = [
-        ("30+", "EMPRESAS", "Atendidas", "B2B", "Apoio técnico e operacional", CRIMSON, "客"),
-        ("75k", "R$", "Orçamento", "defendido", "Estruturação de ecossistema empresarial", GOLD, "金"),
-        ("6", "PAÍSES", "Alcance", "BR US PT CH DE FR", "Atuação 100% remota", SAKURA, "旅"),
-        ("0", "BYTES", "Na nuvem", "IA local", "Privacidade por design e LGPD", MATCHA, "無"),
+        ("30+", T[27], T[28], "B2B", T[29], CRIMSON, "客"),
+        ("75k", "R$", T[30], T[31], T[32], GOLD, "金"),
+        ("6", T[33], T[34], "BR US PT CH DE FR", T[35], SAKURA, "旅"),
+        ("12", T[36], T[37], "FFive Hub", T[38], MATCHA, "無"),
     ]
     cw, gap = 205, 20
     out = []
@@ -236,24 +221,20 @@ def achievements():
 <rect x="{x+22}" y="32" width="60" height="60" rx="5" fill="{c}" fill-opacity=".10" stroke="{c}" stroke-opacity=".7" stroke-width="2" transform="rotate(-4 {x+52} 62)"/>
 <circle cx="{x+52}" cy="62" r="40" fill="none" stroke="{c}" stroke-opacity=".25" stroke-dasharray="3 6"><animateTransform attributeName="transform" type="rotate" from="0 {x+52} 62" to="360 {x+52} 62" dur="18s" repeatCount="indefinite"/></circle>
 {text(x+52, 71 if len(big) < 3 else 69, big, 24 if len(big) < 3 else 19, c, SANS, 800, "middle")}
-{text(x+104, 54, small, 11, c, MONO, 700, "start", 'letter-spacing="2.5"')}
-{text(x+104, 78, t1, 16, TEXT, SANS, 700)}
+{text(x+104, 54, small, 10, c, MONO, 700, "start", 'letter-spacing="2.5"')}
+{text(x+104, 78, t1, 14, TEXT, SANS, 700)}
 {text(x+24, 124, t2, 12.5, MUTED, MONO)}
 {''.join(text(x+24, 152 + j*19, ln, 13.5, TEXT) for j, ln in enumerate(wrap(t3, 23)))}
 </g>""")
     save("achievements.svg", svg(W, H, "\n".join(out),
-         "ZackLab em números: 30+ empresas atendidas, R$ 75k de orçamento defendido, 6 países, 0 bytes na nuvem"))
-
-
-# ----------------------------------------------------------------- project cards
-STATUS_COLORS = {"PÚBLICO": MATCHA, "EM CONSTRUÇÃO": KAKI, "PRIVADO": MUTED}
+         T[9] + " · 30+ " + T[27] + " · R$ 75k · 6 " + T[33] + " · 12 " + T[36]))
 
 
 def project(slug, kicker, name, desc, stack, color, status, kanji, small=False):
     W = 430
     H = 186 if small else 230
     lines = wrap(desc, 50)[: (2 if small else 4)]
-    st_color = STATUS_COLORS.get(status, MUTED)
+    st_color = MATCHA if status == T[39] else KAKI
     stw = len(status) * 7.2 + 26
     out = [f"""<defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="{color}" stop-opacity="0"/><stop offset=".5" stop-color="{color}"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></linearGradient>
 <clipPath id="c"><rect width="{W}" height="{H}" rx="6"/></clipPath>
@@ -276,39 +257,6 @@ def project(slug, kicker, name, desc, stack, color, status, kanji, small=False):
     save(f"project-{slug}.svg", svg(W, H, "\n".join(out), f"{name}: {desc}"))
 
 
-PUBLIC = [
-    ("ffive", "SAAS · 12 ÁREAS MODULARES", "FFive Hub",
-     "Workspace corporativo por profissão: engenharia, SINAPI/BDI, agro, SAP, PCP/PCM, controladoria, auditoria e jurídico (FFive Lex).",
-     ["Next.js", "TypeScript", "SAP OData"], KAKI, "PÚBLICO", "五"),
-    ("shu", "IA LOCAL · DESKTOP", "Shu Island",
-     "Assistente de voz gratuito e offline-first que vive num notch no topo da tela, com Qwen3 e Whisper rodando localmente.",
-     ["Qwen3", "Whisper", "HTML"], CRIMSON, "PÚBLICO", "声"),
-    ("pulsetv", "STREAMING · MULTIPLATAFORMA", "PulseTV",
-     "Player unificado multiplataforma com interface cinema 4K, visual Spatial Glass e perfis.",
-     ["HTML", "JavaScript", "CSS"], SAKURA, "PÚBLICO", "映"),
-    ("ashos", "STREAMING · TV", "AshOS TV",
-     "Todos os streamings, TV ao vivo e YouTube num só lugar, sem anúncios.",
-     ["JavaScript", "HTML", "CSS"], GOLD, "PÚBLICO", "灰"),
-]
-SMALL = [
-    ("zacklab", "CONSULTORIA · SITE", "ZackLab",
-     "Consultoria de IA local, automação de processos, ERPs e software sob medida.",
-     ["CSS", "Vercel"], MATCHA, "PÚBLICO", "研"),
-    ("portfolio", "PORTFÓLIO", "Portfólio",
-     "Portfólio pessoal com projetos, stack e contato.",
-     ["JavaScript", "Vercel"], MATCHA, "PÚBLICO", "作"),
-]
-BUILDING = [
-    ("gotham", "DEEPTECH B2B · IA LOCAL", "GothamOS",
-     "Camada executiva de IA local (Qwen/Ollama) para auditoria, contratos e ERPs, com 0 bytes enviados à nuvem e conformidade LGPD.",
-     ["TypeScript", "Node.js", "Ollama"], AMBER, "EM CONSTRUÇÃO", "影"),
-    ("sly", "NEUROTECNOLOGIA · PWA", "Sly",
-     "Hub de performance cognitiva estilo streaming: neurobiologia, foco profundo e regulação circadiana em trilhas e microaulas.",
-     ["PWA", "React", "TypeScript"], SAKURA, "EM CONSTRUÇÃO", "心"),
-]
-
-
-# ----------------------------------------------------------------- footer
 def footer():
     W, H = 1200, 170
     body = f"""
@@ -322,33 +270,36 @@ def footer():
 <rect x="-400" y="122" width="400" height="16" rx="8" fill="url(#mist)"><animate attributeName="x" values="-400;1200" dur="14s" repeatCount="indefinite"/></rect>
 <rect x="-400" y="142" width="300" height="12" rx="6" fill="url(#mist)"><animate attributeName="x" values="1200;-400" dur="18s" repeatCount="indefinite"/></rect>
 {petals(6, W, H, 3)}
-<text x="600" y="34" text-anchor="middle" font-family="{MONO}" font-size="14"><tspan fill="{MATCHA}">✓</tspan><tspan fill="{MUTED}">  build passed · </tspan><tspan fill="{TEXT}">obrigado pela visita</tspan><tspan fill="{CRIMSON}"> ▌</tspan></text>
+<text x="600" y="34" text-anchor="middle" font-family="{MONO}" font-size="14"><tspan fill="{MATCHA}">✓</tspan><tspan fill="{MUTED}">  {T[75]} · </tspan><tspan fill="{TEXT}">{T[56]}</tspan><tspan fill="{CRIMSON}"> ▌</tspan></text>
 {text(600, 62, "一 期 一 会", 15, GOLD, SERIF_JP, 700, "middle", 'letter-spacing="6"')}
 """
-    save("footer.svg", svg(W, H, body, "Obrigado pela visita — ichigo ichie"))
+    save("footer.svg", svg(W, H, body, T[56]))
 
 
-SECTIONS = [
-    ("about", "01", "whoami", "SOBRE", "自己"),
-    ("wins", "02", "cat numeros.log", "EM NÚMEROS", "数字"),
-    ("projects", "03", "ls projetos/ --destaque", "PROJETOS", "作品"),
-    ("building", "04", "git checkout em-construcao", "EM CONSTRUÇÃO", "修行"),
-    ("stack", "05", "cat arsenal.json", "TECNOLOGIAS", "武器"),
-    ("stats", "06", "git log --stat --all", "ATIVIDADE", "足跡"),
-    ("contact", "07", "./contato.sh", "CONTATO", "連絡"),
-]
-
-if __name__ == "__main__":
+def render(strings, folder):
+    global T, OUT
+    T, OUT = strings, folder
     header()
-    for section in SECTIONS:
-        title(*section)
+    sections = [
+        ("about", "whoami", "自己"), ("wins", "cat metrics.log", "数字"),
+        ("projects", "ls projects/ --featured", "作品"), ("building", "git checkout development", "修行"),
+        ("stack", "cat stack.json", "武器"), ("stats", "git log --stat --all", "足跡"),
+        ("contact", "./contact.sh", "連絡"),
+    ]
+    for i, (slug, cmd, seal) in enumerate(sections):
+        title(slug, f"{i+1:02}", cmd, T[8+i].upper(), seal)
     about()
     achievements()
-    for p in PUBLIC:
-        project(*p)
-    for p in SMALL:
-        project(*p, small=True)
-    for p in BUILDING:
-        project(*p)
+    project("ffive", T[41], "FFive Hub", T[42], ["Next.js", "TypeScript", "SAP OData"], KAKI, T[39], "五")
+    project("shu", T[43], "Shu Island", T[44], ["Electron", "Whisper", "MCP"], CRIMSON, T[39], "声")
+    project("pulsetv", T[45], "PulseTV", T[46], ["Java", "JavaScript", "PostgreSQL"], SAKURA, T[39], "映")
+    project("ashos", "STREAMING · TV", "AshOS TV", T[47], ["JavaScript", "HTML", "CSS"], GOLD, T[39], "灰")
+    project("zacklab", T[48], "ZackLab", T[49], ["CSS", "Vercel"], MATCHA, T[39], "研", True)
+    project("portfolio", T[50].upper(), T[50], T[51], ["TypeScript", "Vercel"], MATCHA, T[39], "作", True)
+    project("gotham", T[52], "GothamOS", T[53], ["TypeScript", "Node.js", "Ollama"], AMBER, T[40], "影")
+    project("sly", T[54], "Sly", T[55], ["PWA", "React", "TypeScript"], SAKURA, T[40], "心")
     footer()
-    print("ok")
+
+
+if __name__ == "__main__":
+    render(T, OUT)

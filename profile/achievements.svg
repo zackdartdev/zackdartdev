@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img">
-<title>ZackLab em números: 30+ empresas atendidas, R$ 75k de orçamento defendido, 6 países, 0 bytes na nuvem</title>
+<title>By the numbers · 30+ CLIENTS · R$ 75k · 6 MARKETS · 12 MODULES</title>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.2s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" dur=".5s" begin="0.2s" fill="freeze"/>
 <rect x="0.5" y=".5" width="204" height="189" rx="6" fill="#14100e" stroke="#33261f"/>
@@ -8,10 +8,10 @@
 <rect x="22" y="32" width="60" height="60" rx="5" fill="#d32638" fill-opacity=".10" stroke="#d32638" stroke-opacity=".7" stroke-width="2" transform="rotate(-4 52 62)"/>
 <circle cx="52" cy="62" r="40" fill="none" stroke="#d32638" stroke-opacity=".25" stroke-dasharray="3 6"><animateTransform attributeName="transform" type="rotate" from="0 52 62" to="360 52 62" dur="18s" repeatCount="indefinite"/></circle>
 <text x="52" y="69" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="800" fill="#d32638" text-anchor="middle" >30+</text>
-<text x="104" y="54" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#d32638" text-anchor="start" letter-spacing="2.5">EMPRESAS</text>
-<text x="104" y="78" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#efe7da" text-anchor="start" >Atendidas</text>
+<text x="104" y="54" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="700" fill="#d32638" text-anchor="start" letter-spacing="2.5">CLIENTS</text>
+<text x="104" y="78" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#efe7da" text-anchor="start" >Supported</text>
 <text x="24" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#8c7f71" text-anchor="start" >B2B</text>
-<text x="24" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >Apoio técnico e</text><text x="24" y="171" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >operacional</text>
+<text x="24" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >Technical and</text><text x="24" y="171" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >operational support</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.4s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" dur=".5s" begin="0.4s" fill="freeze"/>
@@ -21,10 +21,10 @@
 <rect x="247" y="32" width="60" height="60" rx="5" fill="#d4a64a" fill-opacity=".10" stroke="#d4a64a" stroke-opacity=".7" stroke-width="2" transform="rotate(-4 277 62)"/>
 <circle cx="277" cy="62" r="40" fill="none" stroke="#d4a64a" stroke-opacity=".25" stroke-dasharray="3 6"><animateTransform attributeName="transform" type="rotate" from="0 277 62" to="360 277 62" dur="18s" repeatCount="indefinite"/></circle>
 <text x="277" y="69" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="800" fill="#d4a64a" text-anchor="middle" >75k</text>
-<text x="329" y="54" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#d4a64a" text-anchor="start" letter-spacing="2.5">R$</text>
-<text x="329" y="78" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#efe7da" text-anchor="start" >Orçamento</text>
-<text x="249" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#8c7f71" text-anchor="start" >defendido</text>
-<text x="249" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >Estruturação de</text><text x="249" y="171" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >ecossistema empresarial</text>
+<text x="329" y="54" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="700" fill="#d4a64a" text-anchor="start" letter-spacing="2.5">R$</text>
+<text x="329" y="78" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#efe7da" text-anchor="start" >Budget</text>
+<text x="249" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#8c7f71" text-anchor="start" >Joint proposal</text>
+<text x="249" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >Helped prepare and</text><text x="249" y="171" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >present the budget</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.6s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" dur=".5s" begin="0.6s" fill="freeze"/>
@@ -34,10 +34,10 @@
 <rect x="472" y="32" width="60" height="60" rx="5" fill="#eaa3b4" fill-opacity=".10" stroke="#eaa3b4" stroke-opacity=".7" stroke-width="2" transform="rotate(-4 502 62)"/>
 <circle cx="502" cy="62" r="40" fill="none" stroke="#eaa3b4" stroke-opacity=".25" stroke-dasharray="3 6"><animateTransform attributeName="transform" type="rotate" from="0 502 62" to="360 502 62" dur="18s" repeatCount="indefinite"/></circle>
 <text x="502" y="71" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#eaa3b4" text-anchor="middle" >6</text>
-<text x="554" y="54" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#eaa3b4" text-anchor="start" letter-spacing="2.5">PAÍSES</text>
-<text x="554" y="78" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#efe7da" text-anchor="start" >Alcance</text>
+<text x="554" y="54" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="700" fill="#eaa3b4" text-anchor="start" letter-spacing="2.5">MARKETS</text>
+<text x="554" y="78" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#efe7da" text-anchor="start" >Countries</text>
 <text x="474" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#8c7f71" text-anchor="start" >BR US PT CH DE FR</text>
-<text x="474" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >Atuação 100% remota</text>
+<text x="474" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >Remote client support</text>
 </g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.8s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 12" to="0 0" dur=".5s" begin="0.8s" fill="freeze"/>
@@ -46,10 +46,10 @@
 <text x="850" y="172" font-family="'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN','MS Mincho',serif" font-size="96" font-weight="900" fill="#9fb27c" text-anchor="middle" opacity=".08">無</text>
 <rect x="697" y="32" width="60" height="60" rx="5" fill="#9fb27c" fill-opacity=".10" stroke="#9fb27c" stroke-opacity=".7" stroke-width="2" transform="rotate(-4 727 62)"/>
 <circle cx="727" cy="62" r="40" fill="none" stroke="#9fb27c" stroke-opacity=".25" stroke-dasharray="3 6"><animateTransform attributeName="transform" type="rotate" from="0 727 62" to="360 727 62" dur="18s" repeatCount="indefinite"/></circle>
-<text x="727" y="71" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#9fb27c" text-anchor="middle" >0</text>
-<text x="779" y="54" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#9fb27c" text-anchor="start" letter-spacing="2.5">BYTES</text>
-<text x="779" y="78" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#efe7da" text-anchor="start" >Na nuvem</text>
-<text x="699" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#8c7f71" text-anchor="start" >IA local</text>
-<text x="699" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >Privacidade por design</text><text x="699" y="171" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >e LGPD</text>
+<text x="727" y="71" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#9fb27c" text-anchor="middle" >12</text>
+<text x="779" y="54" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="700" fill="#9fb27c" text-anchor="start" letter-spacing="2.5">MODULES</text>
+<text x="779" y="78" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#efe7da" text-anchor="start" >Workflows</text>
+<text x="699" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#8c7f71" text-anchor="start" >FFive Hub</text>
+<text x="699" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >Engineering, finance</text><text x="699" y="171" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#efe7da" text-anchor="start" >and legal operations</text>
 </g>
 </svg>

@@ -331,10 +331,9 @@ def heatmap_3d(d):
 
 
 def render(d):
-    (OUT / "stats.svg").write_text(stats_card(d), encoding="utf-8")
-    (OUT / "langs.svg").write_text(langs_card(d), encoding="utf-8")
-    (OUT / "heatmap.svg").write_text(heatmap(d), encoding="utf-8")
-    (OUT / "heatmap-3d.svg").write_text(heatmap_3d(d), encoding="utf-8")
+    from translate import render_stats
+    render_stats({"stats": stats_card(d), "langs": langs_card(d),
+                  "heatmap": heatmap(d), "heatmap-3d": heatmap_3d(d)})
 
 
 if __name__ == "__main__":

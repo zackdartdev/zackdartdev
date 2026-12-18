@@ -1,0 +1,76 @@
+en|fr|es|pt-BR|de
+ZackLab founder · Systems integration|Fondateur de ZackLab · Intégration SI|Fundador de ZackLab · Integración de sistemas|Fundador da ZackLab · Integração de sistemas|Gründer von ZackLab · Systemintegration
+running Qwen locally with Ollama|exécuter Qwen en local avec Ollama|ejecutar Qwen en local con Ollama|rodando Qwen localmente com Ollama|Qwen lokal mit Ollama ausführen
+connecting APIs with OAuth 2.0|connecter des API avec OAuth 2.0|conectar APIs con OAuth 2.0|conectando APIs com OAuth 2.0|APIs mit OAuth 2.0 anbinden
+building dashboards for finance teams|créer des tableaux de bord financiers|crear paneles de control financiero|criando painéis para equipes financeiras|Finanzberichte automatisieren
+developing Shu Island and FFive Hub|développer Shu Island et FFive Hub|desarrollar Shu Island y FFive Hub|desenvolvendo Shu Island e FFive Hub|Shu Island und FFive Hub entwickeln
+From business process to code|Du processus métier au code|Del proceso al código|Do processo ao código|Vom Geschäftsprozess zum Code
+LOCAL AI · ERP · FINANCE · AUTOMATION|IA LOCALE · ERP · FINANCE · AUTOMATISATION|IA LOCAL · ERP · FINANZAS · AUTOMATIZACIÓN|IA LOCAL · ERP · FINANÇAS · AUTOMAÇÃO|LOKALE KI · ERP · FINANZEN · AUTOMATISIERUNG
+About|À propos|Sobre mí|Sobre mim|Über mich
+By the numbers|En chiffres|En cifras|Em números|In Zahlen
+Projects|Projets|Proyectos|Projetos|Projekte
+In development|En développement|En desarrollo|Em construção|In Entwicklung
+Technologies|Technologies|Tecnologías|Tecnologias|Technologien
+Activity|Activité|Actividad|Atividade|Aktivität
+Contact|Contact|Contacto|Contato|Kontakt
+I'm Isaac Lamego Silva, a systems integration analyst and founder of ZackLab.|Je suis Isaac Lamego Silva, analyste en intégration et fondateur de ZackLab.|Soy Isaac Lamego Silva, analista de integración y fundador de ZackLab.|Sou Isaac Lamego Silva, analista de integração e fundador da ZackLab.|Ich bin Isaac Lamego Silva, Systemintegrator und Gründer von ZackLab.
+I build APIs, connect ERP systems and give local AI models access to tools.|Je crée des API, relie des ERP et connecte les modèles locaux à des outils.|Creo APIs, conecto sistemas ERP e integro modelos locales con herramientas.|Crio APIs, conecto ERPs e integro modelos locais de IA a ferramentas.|Ich entwickle APIs, verknüpfe ERP-Systeme und binde lokale KI an Tools an.
+In Shu Island, you approve each tool call before the model can run it.|Dans Shu Island, vous validez chaque appel d’outil avant son exécution.|En Shu Island, autorizas cada llamada a una herramienta antes de su ejecución.|No Shu Island, você confirma cada chamada de ferramenta antes da execução.|In Shu Island bestätigen Sie jeden Tool-Aufruf vor der Ausführung.
+WORK|ACTIVITÉ|TRABAJO|TRABALHO|ARBEIT
+ZackLab · Custom software and process automation|ZackLab · Logiciels sur mesure et automatisation|ZackLab · Software a medida y automatización|ZackLab · Software sob medida e automação|ZackLab · Individuelle Software und Automatisierung
+EDUCATION|FORMATION|FORMACIÓN|FORMAÇÃO|ABSCHLUSS
+Systems Analysis and Development · IBMR|Analyse et développement de systèmes · IBMR|Análisis y desarrollo de sistemas · IBMR|Análise e Desenvolvimento de Sistemas · IBMR|Systemanalyse und Softwareentwicklung · IBMR
+BUILDING|EN COURS|EN CURSO|EM CURSO|IN ARBEIT
+INTERESTS|INTÉRÊTS|INTERESES|INTERESSES|INTERESSEN
+Neuroscience, decision-making and financial control|Neurosciences, prise de décision et contrôle de gestion|Neurociencia, toma de decisiones y control financiero|Neurociência, tomada de decisão e controladoria|Neurowissenschaften, Entscheidungen und Controlling
+LANGUAGES|LANGUES|IDIOMAS|IDIOMAS|SPRACHEN
+Native Portuguese · English C2|Portugais natif · Anglais C2|Portugués nativo · Inglés C2|Português nativo · Inglês C2|Portugiesisch als Muttersprache · Englisch C2
+CLIENTS|CLIENTS|CLIENTES|CLIENTES|KUNDEN
+Supported|Suivis|Atendidos|Atendidos|Betreut
+Technical and operational support|Assistance technique et opérationnelle|Soporte técnico y operativo|Suporte técnico e operacional|Technischer und operativer Support
+Budget|Budget|Presupuesto|Orçamento|Budget
+Joint proposal|Projet collectif|Propuesta en equipo|Proposta em equipe|Teamprojekt
+Helped prepare and present the budget|Préparation et présentation du budget|Preparación y defensa del presupuesto|Elaboração e defesa do orçamento|Planung und Vorstellung des Budgets
+MARKETS|MARCHÉS|PAÍSES|PAÍSES|LÄNDER
+Countries|Pays|Mercados|Mercados|Märkte
+Remote client support|Assistance à distance|Atención a distancia|Atendimento remoto|Remote-Support
+MODULES|MODULES|MÓDULOS|MÓDULOS|MODULE
+Workflows|Métiers|Procesos|Processos|Abläufe
+Engineering, finance and legal operations|Ingénierie, finance et droit|Ingeniería, finanzas y gestión jurídica|Engenharia, finanças e jurídico|Technik, Finanzen und Recht
+PUBLIC|PUBLIC|PÚBLICO|PÚBLICO|ÖFFENTLICH
+IN PROGRESS|EN COURS|EN CURSO|EM CURSO|IN ARBEIT
+BUSINESS SOFTWARE|LOGICIEL DE GESTION|GESTIÓN EMPRESARIAL|GESTÃO EMPRESARIAL|UNTERNEHMENSSOFTWARE
+Teams track construction costs, work orders and cash flow. The server checks which modules each user can access.|Les équipes suivent les coûts, les interventions et la trésorerie. Le serveur contrôle les accès par module.|Los equipos controlan costes, órdenes y flujo de caja. El servidor comprueba el acceso a cada módulo.|As equipes acompanham custos, ordens de serviço e fluxo de caixa. O servidor confere o acesso a cada módulo.|Teams verfolgen Baukosten, Aufträge und Cashflow. Der Server prüft den Zugriff auf jedes Modul.
+LOCAL AI · DESKTOP|IA LOCALE · BUREAU|IA LOCAL · ESCRITORIO|IA LOCAL · DESKTOP|LOKALE KI · DESKTOP
+Dictate with Whisper, run Qwen locally and connect your calendar through OAuth 2.0.|Dictez avec Whisper, exécutez Qwen en local et connectez votre agenda via OAuth 2.0.|Dicta con Whisper, ejecuta Qwen en local y conecta tu calendario con OAuth 2.0.|Dite com Whisper, rode Qwen localmente e conecte sua agenda via OAuth 2.0.|Mit Whisper diktieren, Qwen lokal ausführen und den Kalender über OAuth 2.0 verbinden.
+VIDEO · MULTIPLATFORM|VIDÉO · MULTIPLATEFORME|VÍDEO · MULTIPLATAFORMA|VÍDEO · MULTIPLATAFORMA|VIDEO · MULTIPLATFORM
+A video player for the web, Android and Windows. The streaming proxy fetches byte ranges as you seek.|Lecteur web, Android et Windows. Le proxy demande des plages d’octets quand vous avancez dans la vidéo.|Reproductor web, Android y Windows. El proxy solicita rangos de bytes al avanzar en el vídeo.|Player para web, Android e Windows. Ao avançar o vídeo, o proxy solicita intervalos de bytes.|Player für Web, Android und Windows. Beim Spulen ruft der Proxy die passenden Bytebereiche ab.
+A browser interface for finding live channels and browsing a video catalog.|Une interface web pour explorer un catalogue vidéo et retrouver les chaînes en direct.|Una interfaz web para buscar canales en directo y explorar un catálogo de vídeos.|Interface web para encontrar canais ao vivo e navegar pelo catálogo de vídeos.|Weboberfläche für Live-Sender und den Videokatalog.
+CONSULTING|CONSEIL|CONSULTORÍA|CONSULTORIA|BERATUNG
+Local AI, ERP integration and custom software for business teams.|IA locale, intégration ERP et logiciels métier sur mesure.|IA local, integración de ERP y software a medida.|IA local, integração de ERPs e software sob medida.|Lokale KI, ERP-Integration und individuelle Software.
+Portfolio|Portfolio|Portafolio|Portfólio|Portfolio
+Selected work, career history and contact details.|Projets, parcours professionnel et coordonnées.|Proyectos, trayectoria profesional y contacto.|Projetos, trajetória profissional e contato.|Projekte, Werdegang und Kontaktdaten.
+LOCAL AI · BUSINESS|IA LOCALE · GESTION|IA LOCAL · EMPRESAS|IA LOCAL · NEGÓCIOS|LOKALE KI · BUSINESS
+Explore the GothamOS demo for audit reviews, contract analysis and ERP workflows with local models.|Découvrez la démo de GothamOS pour les audits, les contrats et les processus ERP avec des modèles locaux.|Explora la demo de GothamOS para auditorías, contratos y procesos de ERP con modelos locales.|Explore a demonstração do GothamOS para auditorias, contratos e processos de ERP com modelos locais.|Die GothamOS-Demo zeigt Audits, Vertragsanalysen und ERP-Prozesse mit lokalen Modellen.
+NEUROTECH · PWA|NEUROTECH · PWA|NEUROTECNOLOGÍA|NEUROTECNOLOGIA|NEUROTECH · PWA
+Short lessons on attention, neurobiology and circadian rhythms, organized into learning paths.|Des parcours de leçons courtes sur l’attention, la neurobiologie et les rythmes circadiens.|Lecciones breves sobre atención, neurobiología y ritmos circadianos organizadas por temas.|Trilhas de aulas curtas sobre atenção, neurobiologia e ritmos circadianos.|Kurze Lerneinheiten zu Aufmerksamkeit, Neurobiologie und zirkadianen Rhythmen.
+Thanks for visiting|Merci de votre visite|Gracias por tu visita|Obrigado pela visita|Danke für den Besuch
+Available for integration projects and consulting on local AI and business systems.|Disponible pour des projets d’intégration et du conseil en IA locale et systèmes de gestion.|Disponible para proyectos de integración y consultoría en IA local y sistemas empresariales.|Disponível para projetos de integração e consultoria em IA local e sistemas de gestão.|Offen für Integrationsprojekte und Beratung zu lokaler KI und Unternehmenssoftware.
+Repositories|Dépôts|Repositorios|Repositórios|Repositorys
+Local AI and automation|IA locale et automatisation|IA local y automatización|IA local e automação|Lokale KI und Automatisierung
+Agents|Agents|Agentes|Agentes|Agenten
+Interfaces and motion|Interfaces et animations|Interfaces y animación|Interfaces e animação|Oberflächen und Animation
+Backend and mobile|Backend et mobile|Backend y móvil|Backend e mobile|Backend und mobile Apps
+APIs and security|API et sécurité|APIs y seguridad|APIs e segurança|APIs und Sicherheit
+Access control|Contrôle d’accès|Control de acceso|Controle de acesso|Zugriffskontrolle
+Rate limiting|Limitation de débit|Límite de solicitudes|Limite de requisições|Anfragelimits
+Data and reporting|Données et rapports|Datos e informes|Dados e relatórios|Daten und Berichte
+ERP and operations|ERP et opérations|ERP y operaciones|ERP e operações|ERP und Prozesse
+SAP fundamentals|Notions de SAP|Conceptos de SAP|Noções de SAP|SAP-Grundlagen
+Development and delivery|Développement et livraison|Desarrollo y entrega|Desenvolvimento e entrega|Entwicklung und Auslieferung
+Asynchronous APIs|API asynchrones|APIs asíncronas|APIs assíncronas|Asynchrone APIs
+Demo|Démo|Demo|Demonstração|Demo
+GitHub statistics|Statistiques GitHub|Estadísticas de GitHub|Estatísticas do GitHub|GitHub-Statistik
+Most used languages|Langages les plus utilisés|Lenguajes más usados|Linguagens mais usadas|Meistgenutzte Sprachen
+Contributions over the past year|Contributions sur un an|Contribuciones del último año|Contribuições no último ano|Beiträge im letzten Jahr
+Build passed|Compilation réussie|Compilación correcta|Compilação concluída|Build erfolgreich

@@ -1,10 +1,10 @@
-name: Atualizar estatísticas do perfil
+name: Refresh multilingual profile
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 6 * * *"   # todo dia, ~03h de Brasília
+    - cron: "17 6 * * *"   # daily, 03:17 in Brasilia
   workflow_dispatch:
 
 permissions:
@@ -20,16 +20,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Gerar cards com dados reais
+      - name: Build translated profile pages and charts
         env:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
           GH_USER: ${{ github.repository_owner }}
-        run: python profile/gen_stats.py
+        run: |
+          python profile/translate.py
+          python profile/gen_stats.py
 
-      - name: Salvar no repositório
+      - name: Commit generated files
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg profile/langs.svg profile/heatmap.svg profile/heatmap-3d.svg
-          git diff --cached --quiet || git commit -m "Atualiza estatísticas do perfil"
+          git add README*.md profile/*.svg profile/i18n/
+          git diff --cached --quiet || git commit -m "Refresh translated profile cards"
           git push
