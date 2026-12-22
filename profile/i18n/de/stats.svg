@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="880" height="170" role="img">
-<title>Statistik: 236 Beiträge, 194 commits, 206 im letzten Jahr, 24 Repositorys</title>
+<title>Statistik: 238 Beiträge, 196 commits, 208 im letzten Jahr, 24 Repositorys</title>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".5s" begin="0.15s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur=".5s" begin="0.15s" fill="freeze"/>
 <rect x="0.5" y=".5" width="204" height="169" rx="6" fill="#14100e" stroke="#33261f"/>
 <rect x="20" y="22" width="26" height="4" rx="2" fill="#d32638"/>
-<text x="20" y="92" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="#efe7da" text-anchor="start" letter-spacing="-1">236</text>
+<text x="20" y="92" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="#efe7da" text-anchor="start" letter-spacing="-1">238</text>
 <text x="20" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#d32638" text-anchor="start" letter-spacing="2">BEITRÄGE</text>
 <text x="20" y="145" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#8c7f71" text-anchor="start" >seit 2023</text>
 </g>
@@ -12,7 +12,7 @@
 <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur=".5s" begin="0.30s" fill="freeze"/>
 <rect x="225.5" y=".5" width="204" height="169" rx="6" fill="#14100e" stroke="#33261f"/>
 <rect x="245" y="22" width="26" height="4" rx="2" fill="#d4a64a"/>
-<text x="245" y="92" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="#efe7da" text-anchor="start" letter-spacing="-1">194</text>
+<text x="245" y="92" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="#efe7da" text-anchor="start" letter-spacing="-1">196</text>
 <text x="245" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#d4a64a" text-anchor="start" letter-spacing="2">COMMITS</text>
 <text x="245" y="145" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#8c7f71" text-anchor="start" >seit Beginn</text>
 </g>
@@ -20,7 +20,7 @@
 <animateTransform attributeName="transform" type="translate" from="0 10" to="0 0" dur=".5s" begin="0.45s" fill="freeze"/>
 <rect x="450.5" y=".5" width="204" height="169" rx="6" fill="#14100e" stroke="#33261f"/>
 <rect x="470" y="22" width="26" height="4" rx="2" fill="#9fb27c"/>
-<text x="470" y="92" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="#efe7da" text-anchor="start" letter-spacing="-1">206</text>
+<text x="470" y="92" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="800" fill="#efe7da" text-anchor="start" letter-spacing="-1">208</text>
 <text x="470" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#9fb27c" text-anchor="start" letter-spacing="2">LETZTES JAHR</text>
 <text x="470" y="145" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="400" fill="#8c7f71" text-anchor="start" >Beiträge</text>
 </g>
