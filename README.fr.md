@@ -29,7 +29,7 @@
 
 <p align="center">
   <a href="https://github.com/zackdartdev/ffive-hub"><img src="profile/i18n/fr/project-ffive.svg" width="49%" alt="FFive Hub · Les équipes suivent les coûts, les interventions et la trésorerie. Le serveur contrôle les accès par module." /></a>
-  <a href="https://terraform-board-hub.vercel.app/apresentacao"><img src="profile/i18n/fr/project-terraform.svg" width="49%" alt="Terraform · Cinq agents transforment vos notes en tâches, échéances et décisions. Avec un modèle cloud, local ou sans IA." /></a>
+  <a href="https://terraform-board-hub.vercel.app/apresentacao"><img src="profile/i18n/fr/project-terraform.svg" width="49%" alt="Terraform Hub · Cinq agents transforment vos notes en tâches, échéances et décisions. Avec un modèle cloud, local ou sans IA." /></a>
   <a href="https://github.com/zackdartdev/heyshu"><img src="profile/i18n/fr/project-shu.svg" width="49%" alt="Shu Island · Dictez avec Whisper, exécutez Qwen en local et connectez votre agenda via OAuth 2.0." /></a>
   <a href="https://github.com/zackdartdev/pulsetv"><img src="profile/i18n/fr/project-pulsetv.svg" width="49%" alt="PulseTV · Lecteur web, Android et Windows. Le proxy demande des plages d’octets quand vous avancez dans la vidéo." /></a>
   <a href="https://github.com/zackdartdev/zacklab-site"><img src="profile/i18n/fr/project-zacklab.svg" width="49%" alt="ZackLab · IA locale, intégration ERP et logiciels métier sur mesure." /></a>

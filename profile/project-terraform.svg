@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 230" width="430" height="230" role="img">
-<title>Terraform: Five agents turn loose notes into tasks, deadlines and decisions. Works with cloud or local models, or none.</title>
+<title>Terraform Hub: Five agents turn loose notes into tasks, deadlines and decisions. Works with cloud or local models, or none.</title>
 <defs><linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#d32638" stop-opacity="0"/><stop offset=".5" stop-color="#d32638"/><stop offset="1" stop-color="#d32638" stop-opacity="0"/></linearGradient>
 <clipPath id="c"><rect width="430" height="230" rx="6"/></clipPath>
 <radialGradient id="gl" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#d32638" stop-opacity=".13"/><stop offset="1" stop-color="#d32638" stop-opacity="0"/></radialGradient></defs>
@@ -11,7 +11,7 @@
 </g>
 <rect x="0" y="22" width="3" height="18" fill="#d32638"/>
 <text x="24" y="36" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#d32638" text-anchor="start" letter-spacing="2.5">PROJECT MANAGEMENT · AI</text>
-<text x="24" y="70" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="800" fill="#efe7da" text-anchor="start" >Terraform</text>
+<text x="24" y="70" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="800" fill="#efe7da" text-anchor="start" >Terraform Hub</text>
 <rect x="336.8" y="20" width="69.2" height="22" rx="3" fill="#9fb27c" fill-opacity=".10" stroke="#9fb27c" stroke-opacity=".5"/>
 <circle cx="348.8" cy="31" r="3.5" fill="#9fb27c"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <text x="377.4" y="35" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#9fb27c" text-anchor="middle" letter-spacing="1">PUBLIC</text>
