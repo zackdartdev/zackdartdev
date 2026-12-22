@@ -32,7 +32,6 @@
   <a href="https://terraform-board-hub.vercel.app/apresentacao"><img src="profile/i18n/de/project-terraform.svg" width="49%" alt="Terraform · Fünf Agenten machen aus Notizen Aufgaben, Termine und Entscheidungen. Mit Cloud-Modell, lokal oder ohne KI." /></a>
   <a href="https://github.com/zackdartdev/heyshu"><img src="profile/i18n/de/project-shu.svg" width="49%" alt="Shu Island · Mit Whisper diktieren, Qwen lokal ausführen und den Kalender über OAuth 2.0 verbinden." /></a>
   <a href="https://github.com/zackdartdev/pulsetv"><img src="profile/i18n/de/project-pulsetv.svg" width="49%" alt="PulseTV · Player für Web, Android und Windows. Beim Spulen ruft der Proxy die passenden Bytebereiche ab." /></a>
-  <a href="https://github.com/zackdartdev/ashos-tv"><img src="profile/i18n/de/project-ashos.svg" width="49%" alt="AshOS TV · Weboberfläche für Live-Sender und den Videokatalog." /></a>
   <a href="https://github.com/zackdartdev/zacklab-site"><img src="profile/i18n/de/project-zacklab.svg" width="49%" alt="ZackLab · Lokale KI, ERP-Integration und individuelle Software." /></a>
   <a href="https://analystzack-dev.vercel.app"><img src="profile/i18n/de/project-portfolio.svg" width="49%" alt="Portfolio · Projekte, Werdegang und Kontaktdaten." /></a>
 </p>

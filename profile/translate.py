@@ -59,7 +59,7 @@ def page(lang, t):
     center(image("achievements", f"30+ {t[27]} · R$ 75k · 6 {t[33]} · 12 {t[36]}"))
     section(3, "projects")
     center(card(BASE+"/ffive-hub","ffive","FFive Hub",42), card(TERRAFORM,"terraform","Terraform",77), card(BASE+"/heyshu","shu","Shu Island",44),
-           card(BASE+"/pulsetv","pulsetv","PulseTV",46), card(BASE+"/ashos-tv","ashos","AshOS TV",47),
+           card(BASE+"/pulsetv","pulsetv","PulseTV",46),
            card(BASE+"/zacklab-site","zacklab","ZackLab",49), card(PORT,"portfolio",t[50],51))
     section(4,"building")
     center(card(GOTHAM,"gotham","GothamOS",53),card(SITE,"sly","Sly",55))
