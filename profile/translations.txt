@@ -74,3 +74,5 @@ GitHub statistics|Statistiques GitHub|Estadísticas de GitHub|Estatísticas do G
 Most used languages|Langages les plus utilisés|Lenguajes más usados|Linguagens mais usadas|Meistgenutzte Sprachen
 Contributions over the past year|Contributions sur un an|Contribuciones del último año|Contribuições no último ano|Beiträge im letzten Jahr
 Build passed|Compilation réussie|Compilación correcta|Compilação concluída|Build erfolgreich
+PROJECT MANAGEMENT · AI|GESTION DE PROJET · IA|GESTIÓN DE PROYECTOS · IA|GESTÃO DE PROJETOS · IA|PROJEKTMANAGEMENT · KI
+Five agents turn loose notes into tasks, deadlines and decisions. Works with cloud or local models, or none.|Cinq agents transforment vos notes en tâches, échéances et décisions. Avec un modèle cloud, local ou sans IA.|Cinco agentes convierten notas sueltas en tareas, plazos y decisiones. Con modelos en la nube, locales o sin IA.|Cinco agentes transformam ideias soltas em tarefas, prazos e decisões. Com modelos na nuvem, locais ou sem IA.|Fünf Agenten machen aus Notizen Aufgaben, Termine und Entscheidungen. Mit Cloud-Modell, lokal oder ohne KI.

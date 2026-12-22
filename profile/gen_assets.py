@@ -291,6 +291,7 @@ def render(strings, folder):
     about()
     achievements()
     project("ffive", T[41], "FFive Hub", T[42], ["Next.js", "TypeScript", "SAP OData"], KAKI, T[39], "五")
+    project("terraform", T[76], "Terraform", T[77], ["Next.js", "Three.js", "PostgreSQL"], CRIMSON, T[39], "陣")
     project("shu", T[43], "Shu Island", T[44], ["Electron", "Whisper", "MCP"], CRIMSON, T[39], "声")
     project("pulsetv", T[45], "PulseTV", T[46], ["Java", "JavaScript", "PostgreSQL"], SAKURA, T[39], "映")
     project("ashos", "STREAMING · TV", "AshOS TV", T[47], ["JavaScript", "HTML", "CSS"], GOLD, T[39], "灰")

@@ -29,6 +29,7 @@
 
 <p align="center">
   <a href="https://github.com/zackdartdev/ffive-hub"><img src="profile/i18n/fr/project-ffive.svg" width="49%" alt="FFive Hub · Les équipes suivent les coûts, les interventions et la trésorerie. Le serveur contrôle les accès par module." /></a>
+  <a href="https://terraform-board-hub.vercel.app/apresentacao"><img src="profile/i18n/fr/project-terraform.svg" width="49%" alt="Terraform · Cinq agents transforment vos notes en tâches, échéances et décisions. Avec un modèle cloud, local ou sans IA." /></a>
   <a href="https://github.com/zackdartdev/heyshu"><img src="profile/i18n/fr/project-shu.svg" width="49%" alt="Shu Island · Dictez avec Whisper, exécutez Qwen en local et connectez votre agenda via OAuth 2.0." /></a>
   <a href="https://github.com/zackdartdev/pulsetv"><img src="profile/i18n/fr/project-pulsetv.svg" width="49%" alt="PulseTV · Lecteur web, Android et Windows. Le proxy demande des plages d’octets quand vous avancez dans la vidéo." /></a>
   <a href="https://github.com/zackdartdev/ashos-tv"><img src="profile/i18n/fr/project-ashos.svg" width="49%" alt="AshOS TV · Une interface web pour explorer un catalogue vidéo et retrouver les chaînes en direct." /></a>
