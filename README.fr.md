@@ -29,9 +29,11 @@
 
 <p align="center">
   <a href="https://github.com/zackdartdev/ffive-hub"><img src="profile/i18n/fr/project-ffive.svg" width="49%" alt="FFive Hub · Les équipes suivent les coûts, les interventions et la trésorerie. Le serveur contrôle les accès par module." /></a>
+  <a href="https://becare-hub.vercel.app"><img src="profile/i18n/fr/project-becare.svg" width="49%" alt="BeCare Hub · Lit les rapports de l’hôpital et signale rejets, factures bloquées et reversements incohérents. N’écrit jamais dans sa base." /></a>
   <a href="https://terraform-board-hub.vercel.app/apresentacao"><img src="profile/i18n/fr/project-terraform.svg" width="49%" alt="Terraform Hub · Cinq agents transforment vos notes en tâches, échéances et décisions. Avec un modèle cloud, local ou sans IA." /></a>
   <a href="https://github.com/zackdartdev/heyshu"><img src="profile/i18n/fr/project-shu.svg" width="49%" alt="Shu Island · Dictez avec Whisper, exécutez Qwen en local et connectez votre agenda via OAuth 2.0." /></a>
   <a href="https://github.com/zackdartdev/pulsetv"><img src="profile/i18n/fr/project-pulsetv.svg" width="49%" alt="PulseTV · Lecteur web, Android et Windows. Le proxy demande des plages d’octets quand vous avancez dans la vidéo." /></a>
+  <a href="https://github.com/zackdartdev/zenith-showcase"><img src="profile/i18n/fr/project-zenith.svg" width="49%" alt="Zenith · Lecteur de mangas Android qui traduit les bulles en portugais ou en anglais, sur l’appareil ou votre serveur." /></a>
   <a href="https://github.com/zackdartdev/zacklab-site"><img src="profile/i18n/fr/project-zacklab.svg" width="49%" alt="ZackLab · IA locale, intégration ERP et logiciels métier sur mesure." /></a>
   <a href="https://analystzack-dev.vercel.app"><img src="profile/i18n/fr/project-portfolio.svg" width="49%" alt="Portfolio · Projets, parcours professionnel et coordonnées." /></a>
 </p>
@@ -41,6 +43,7 @@
 <p align="center">
   <a href="https://gothamos-neural-studio.vercel.app"><img src="profile/i18n/fr/project-gotham.svg" width="49%" alt="GothamOS · Découvrez la démo de GothamOS pour les audits, les contrats et les processus ERP avec des modèles locaux." /></a>
   <a href="https://zacklab.vercel.app"><img src="profile/i18n/fr/project-sly.svg" width="49%" alt="Sly · Des parcours de leçons courtes sur l’attention, la neurobiologie et les rythmes circadiens." /></a>
+  <a href="https://adamlet.vercel.app"><img src="profile/i18n/fr/project-adamlet.svg" width="49%" alt="Adamlet · Racontez vos dépenses dans un chat. L’app les classe, rappelle les factures et montre combien dépenser aujourd’hui." /></a>
 </p>
 
 ## <img src="profile/i18n/fr/title-stack.svg" width="880" alt="05 / Technologies" />

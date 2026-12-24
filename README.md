@@ -29,9 +29,11 @@
 
 <p align="center">
   <a href="https://github.com/zackdartdev/ffive-hub"><img src="profile/project-ffive.svg" width="49%" alt="FFive Hub · Teams track construction costs, work orders and cash flow. The server checks which modules each user can access." /></a>
+  <a href="https://becare-hub.vercel.app"><img src="profile/project-becare.svg" width="49%" alt="BeCare Hub · Reads hospital reports and shows denied claims, stalled bills and payouts that don’t add up. It never writes to the hospital database." /></a>
   <a href="https://terraform-board-hub.vercel.app/apresentacao"><img src="profile/project-terraform.svg" width="49%" alt="Terraform Hub · Five agents turn loose notes into tasks, deadlines and decisions. Works with cloud or local models, or none." /></a>
   <a href="https://github.com/zackdartdev/heyshu"><img src="profile/project-shu.svg" width="49%" alt="Shu Island · Dictate with Whisper, run Qwen locally and connect your calendar through OAuth 2.0." /></a>
   <a href="https://github.com/zackdartdev/pulsetv"><img src="profile/project-pulsetv.svg" width="49%" alt="PulseTV · A video player for the web, Android and Windows. The streaming proxy fetches byte ranges as you seek." /></a>
+  <a href="https://github.com/zackdartdev/zenith-showcase"><img src="profile/project-zenith.svg" width="49%" alt="Zenith · An Android manga reader that translates speech bubbles into Portuguese or English, on the device or on your own server." /></a>
   <a href="https://github.com/zackdartdev/zacklab-site"><img src="profile/project-zacklab.svg" width="49%" alt="ZackLab · Local AI, ERP integration and custom software for business teams." /></a>
   <a href="https://analystzack-dev.vercel.app"><img src="profile/project-portfolio.svg" width="49%" alt="Portfolio · Selected work, career history and contact details." /></a>
 </p>
@@ -41,6 +43,7 @@
 <p align="center">
   <a href="https://gothamos-neural-studio.vercel.app"><img src="profile/project-gotham.svg" width="49%" alt="GothamOS · Explore the GothamOS demo for audit reviews, contract analysis and ERP workflows with local models." /></a>
   <a href="https://zacklab.vercel.app"><img src="profile/project-sly.svg" width="49%" alt="Sly · Short lessons on attention, neurobiology and circadian rhythms, organized into learning paths." /></a>
+  <a href="https://adamlet.vercel.app"><img src="profile/project-adamlet.svg" width="49%" alt="Adamlet · Tell it what you spent in a chat. It sorts expenses, reminds you of bills and shows how much you can spend today." /></a>
 </p>
 
 ## <img src="profile/title-stack.svg" width="880" alt="05 / Technologies" />

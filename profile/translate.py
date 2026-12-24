@@ -12,6 +12,8 @@ BASE = "https://github.com/zackdartdev"
 SITE = "https://zacklab.vercel.app"
 GOTHAM = "https://gothamos-neural-studio.vercel.app"
 TERRAFORM = "https://terraform-board-hub.vercel.app/apresentacao"
+ADAMLET = "https://adamlet.vercel.app"
+BECARE = "https://becare-hub.vercel.app"
 PORT = "https://analystzack-dev.vercel.app"
 MAIL = "contato.zacklab@gmail.com"
 
@@ -58,11 +60,11 @@ def page(lang, t):
     section(2, "wins")
     center(image("achievements", f"30+ {t[27]} · R$ 75k · 6 {t[33]} · 12 {t[36]}"))
     section(3, "projects")
-    center(card(BASE+"/ffive-hub","ffive","FFive Hub",42), card(TERRAFORM,"terraform","Terraform Hub",77), card(BASE+"/heyshu","shu","Shu Island",44),
-           card(BASE+"/pulsetv","pulsetv","PulseTV",46),
+    center(card(BASE+"/ffive-hub","ffive","FFive Hub",42), card(BECARE,"becare","BeCare Hub",79), card(TERRAFORM,"terraform","Terraform Hub",77), card(BASE+"/heyshu","shu","Shu Island",44),
+           card(BASE+"/pulsetv","pulsetv","PulseTV",46), card(BASE+"/zenith-showcase","zenith","Zenith",81),
            card(BASE+"/zacklab-site","zacklab","ZackLab",49), card(PORT,"portfolio",t[50],51))
     section(4,"building")
-    center(card(GOTHAM,"gotham","GothamOS",53),card(SITE,"sly","Sly",55))
+    center(card(GOTHAM,"gotham","GothamOS",53),card(SITE,"sly","Sly",55), card(ADAMLET,"adamlet","Adamlet",83))
     section(5,"stack")
     center('<img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,tailwind,threejs,vite,kotlin,dart,git,github,githubactions,vercel,vscode&theme=dark&perline=8" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind, Three.js, Vite, Kotlin, Dart, Git, GitHub, GitHub Actions, Vercel, VS Code" />')
     groups = [

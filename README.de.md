@@ -29,9 +29,11 @@
 
 <p align="center">
   <a href="https://github.com/zackdartdev/ffive-hub"><img src="profile/i18n/de/project-ffive.svg" width="49%" alt="FFive Hub · Teams verfolgen Baukosten, Aufträge und Cashflow. Der Server prüft den Zugriff auf jedes Modul." /></a>
+  <a href="https://becare-hub.vercel.app"><img src="profile/i18n/de/project-becare.svg" width="49%" alt="BeCare Hub · Liest Klinikberichte und zeigt Ablehnungen, offene Rechnungen und unstimmige Honorare. Schreibt nie in die Klinikdatenbank." /></a>
   <a href="https://terraform-board-hub.vercel.app/apresentacao"><img src="profile/i18n/de/project-terraform.svg" width="49%" alt="Terraform Hub · Fünf Agenten machen aus Notizen Aufgaben, Termine und Entscheidungen. Mit Cloud-Modell, lokal oder ohne KI." /></a>
   <a href="https://github.com/zackdartdev/heyshu"><img src="profile/i18n/de/project-shu.svg" width="49%" alt="Shu Island · Mit Whisper diktieren, Qwen lokal ausführen und den Kalender über OAuth 2.0 verbinden." /></a>
   <a href="https://github.com/zackdartdev/pulsetv"><img src="profile/i18n/de/project-pulsetv.svg" width="49%" alt="PulseTV · Player für Web, Android und Windows. Beim Spulen ruft der Proxy die passenden Bytebereiche ab." /></a>
+  <a href="https://github.com/zackdartdev/zenith-showcase"><img src="profile/i18n/de/project-zenith.svg" width="49%" alt="Zenith · Android-Manga-Reader, der Sprechblasen ins Portugiesische oder Englische übersetzt, lokal oder auf eigenem Server." /></a>
   <a href="https://github.com/zackdartdev/zacklab-site"><img src="profile/i18n/de/project-zacklab.svg" width="49%" alt="ZackLab · Lokale KI, ERP-Integration und individuelle Software." /></a>
   <a href="https://analystzack-dev.vercel.app"><img src="profile/i18n/de/project-portfolio.svg" width="49%" alt="Portfolio · Projekte, Werdegang und Kontaktdaten." /></a>
 </p>
@@ -41,6 +43,7 @@
 <p align="center">
   <a href="https://gothamos-neural-studio.vercel.app"><img src="profile/i18n/de/project-gotham.svg" width="49%" alt="GothamOS · Die GothamOS-Demo zeigt Audits, Vertragsanalysen und ERP-Prozesse mit lokalen Modellen." /></a>
   <a href="https://zacklab.vercel.app"><img src="profile/i18n/de/project-sly.svg" width="49%" alt="Sly · Kurze Lerneinheiten zu Aufmerksamkeit, Neurobiologie und zirkadianen Rhythmen." /></a>
+  <a href="https://adamlet.vercel.app"><img src="profile/i18n/de/project-adamlet.svg" width="49%" alt="Adamlet · Ausgaben im Chat erzählen. Die App ordnet sie zu, erinnert an Rechnungen und zeigt, was heute noch drin ist." /></a>
 </p>
 
 ## <img src="profile/i18n/de/title-stack.svg" width="880" alt="05 / Technologien" />
