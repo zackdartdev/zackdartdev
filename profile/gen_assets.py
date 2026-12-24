@@ -295,6 +295,7 @@ def render(strings, folder):
     project("becare", T[78], "BeCare Hub", T[79], ["Next.js", "TypeScript", "PostgreSQL"], MATCHA, T[39], "癒")
     project("zenith", T[80], "Zenith", T[81], ["Kotlin", "Android", "OCR"], SAKURA, T[40], "読")
     project("adamlet", T[82], "Adamlet", T[83], ["React", "TypeScript", "Capacitor"], GOLD, T[40], "財")
+    project("banmycoffee", T[84], "BanMyCoffee", T[85], ["React", "Three.js", "Capacitor"], CRIMSON, T[39], "眠")
     project("shu", T[43], "Shu Island", T[44], ["Electron", "Whisper", "MCP"], CRIMSON, T[39], "声")
     project("pulsetv", T[45], "PulseTV", T[46], ["Java", "JavaScript", "PostgreSQL"], SAKURA, T[39], "映")
     project("ashos", "STREAMING · TV", "AshOS TV", T[47], ["JavaScript", "HTML", "CSS"], GOLD, T[39], "灰")
